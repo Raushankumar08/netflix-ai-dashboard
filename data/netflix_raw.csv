@@ -1,0 +1,551 @@
+show_id,type,title,director,cast,country,date_added,release_year,rating,duration,listed_in,description
+s1000,Movie,War Rise,Steven Spielberg,"Emma Stone, Shah Rukh Khan, Alia Bhatt, Leonardo DiCaprio",,"July 24, 2010",2001,PG,73 min,"Action, Adventure, Horror",An emotional journey of love and sacrifice.
+s1001,TV Show,Rise Night,Steven Spielberg,"Deepika Padukone, Scarlett Johansson, Tom Hanks",Germany,"March 21, 2023",1998,TV-MA,6 Seasons,"Crime, Romance",A gripping story of ambition and betrayal.
+s1002,TV Show,Empire Mystery,James Cameron,"Ranveer Singh, Robert Downey Jr., Tom Hanks, Emma Stone",Australia,"January 10, 2022",2002,TV-MA,4 Seasons,Horror,A thrilling adventure filled with suspense.
+s1003,TV Show,Code Legacy,Martin Scorsese,"Shah Rukh Khan, Scarlett Johansson, Tom Hanks",Spain,"April 04, 2024",2003,G,9 Seasons,Documentary,A gripping story of ambition and betrayal.
+s1004,Movie,Night Legacy,Rajkumar Hirani,"Robert Downey Jr., Tom Hanks, Chris Hemsworth, Emma Stone",Australia,"September 20, 2010",2009,PG-13,101 min,"Adventure, Crime, Romance",A mysterious plot that keeps you guessing.
+s1005,TV Show,Secrets Legacy,Steven Spielberg,"Leonardo DiCaprio, Shah Rukh Khan",United Kingdom,"February 02, 2023",2020,PG,2 Seasons,"Horror, Sci-Fi",A powerful tale of survival and courage.
+s1006,TV Show,Code Shadow,Rajkumar Hirani,"Deepika Padukone, Robert Downey Jr., Shah Rukh Khan, Scarlett Johansson",Italy,"May 30, 2022",1995,G,5 Seasons,"Thriller, Adventure, Comedy",A mysterious plot that keeps you guessing.
+s1007,TV Show,Game Power,Martin Scorsese,"Emma Stone, Leonardo DiCaprio, Robert Downey Jr., Tom Hanks",,"May 01, 2024",2024,TV-14,4 Seasons,Action,A powerful tale of survival and courage.
+s1008,Movie,War Journey,James Cameron,"Chris Hemsworth, Emma Stone",Japan,"December 03, 2011",2008,PG,166 min,"Action, Romance, Horror",A mysterious plot that keeps you guessing.
+s1009,TV Show,Mystery Game,Quentin Tarantino,"Leonardo DiCaprio, Emma Stone, Tom Hanks",United States,"October 29, 2019",1997,TV-MA,4 Seasons,Drama,A thrilling adventure filled with suspense.
+s1010,Movie,Dark Rise,Quentin Tarantino,"Ranveer Singh, Chris Hemsworth, Tom Hanks, Alia Bhatt",Spain,"July 13, 2021",2001,G,125 min,"Horror, Crime",A deep dive into human relationships.
+s1011,Movie,Dream Empire,,"Tom Hanks, Ranveer Singh",Italy,"August 28, 2024",1999,TV-14,129 min,Comedy,A deep dive into human relationships.
+s1012,Movie,Dream Game,Rajkumar Hirani,"Scarlett Johansson, Alia Bhatt",Canada,"February 19, 2011",2007,PG-13,118 min,Horror,A thrilling adventure filled with suspense.
+s1013,TV Show,Secrets War,James Cameron,"Scarlett Johansson, Tom Hanks, Deepika Padukone",United States,"May 25, 2016",2013,TV-MA,6 Seasons,Drama,A powerful tale of survival and courage.
+s1014,TV Show,Mystery Code,Christopher Nolan,"Scarlett Johansson, Shah Rukh Khan",Australia,"April 12, 2021",2002,PG,4 Seasons,"Crime, Drama, Comedy",A deep dive into human relationships.
+s1015,TV Show,Dark Dream,Quentin Tarantino,"Deepika Padukone, Chris Hemsworth",Mexico,"November 07, 2015",1997,,10 Seasons,"Comedy, Crime, Action",A powerful tale of survival and courage.
+s1016,TV Show,Mystery Legacy,Quentin Tarantino,"Chris Hemsworth, Emma Stone",South Korea,"December 21, 2012",2011,,9 Seasons,"Comedy, Thriller",A thrilling adventure filled with suspense.
+s1017,Movie,War Game,Zoya Akhtar,"Robert Downey Jr., Tom Hanks, Deepika Padukone, Chris Hemsworth",Indonesia,"May 26, 2012",1996,R,176 min,"Drama, Crime",A thrilling adventure filled with suspense.
+s1018,Movie,Rise Love,James Cameron,"Leonardo DiCaprio, Shah Rukh Khan, Emma Stone, Robert Downey Jr.",Japan,"April 16, 2024",1996,PG,140 min,Horror,An emotional journey of love and sacrifice.
+s1019,Movie,Legacy Mystery,Christopher Nolan,"Tom Hanks, Shah Rukh Khan",Japan,"November 30, 2016",2008,G,89 min,Thriller,An emotional journey of love and sacrifice.
+s1020,TV Show,Love War,Greta Gerwig,"Tom Hanks, Deepika Padukone, Scarlett Johansson, Alia Bhatt",Spain,"July 23, 2010",1996,PG-13,4 Seasons,"Documentary, Romance",An emotional journey of love and sacrifice.
+s1021,Movie,Dream Dark,Zoya Akhtar,"Robert Downey Jr., Emma Stone, Alia Bhatt",Turkey,"July 13, 2010",2005,TV-MA,103 min,Crime,A thrilling adventure filled with suspense.
+s1022,Movie,Power Secrets,Martin Scorsese,"Shah Rukh Khan, Alia Bhatt, Tom Hanks, Scarlett Johansson",,"June 07, 2012",2008,,173 min,"Action, Documentary, Horror",A gripping story of ambition and betrayal.
+s1023,TV Show,Legacy Dream,Zoya Akhtar,"Alia Bhatt, Robert Downey Jr., Ranveer Singh, Emma Stone",United Kingdom,"December 23, 2023",2001,R,3 Seasons,"Crime, Romance, Horror",A powerful tale of survival and courage.
+s1024,Movie,Rise Dark,Sanjay Leela Bhansali,"Chris Hemsworth, Ranveer Singh, Emma Stone",Japan,"October 25, 2016",2010,G,91 min,"Comedy, Romance, Documentary",A gripping story of ambition and betrayal.
+s1025,Movie,Dark Night,Christopher Nolan,,South Korea,"December 17, 2016",1997,G,143 min,Horror,A deep dive into human relationships.
+s1026,TV Show,Love Dream,Rajkumar Hirani,"Scarlett Johansson, Emma Stone",Japan,"June 22, 2015",2002,TV-MA,8 Seasons,Sci-Fi,A mysterious plot that keeps you guessing.
+s1027,TV Show,Power Code,James Cameron,"Chris Hemsworth, Scarlett Johansson, Ranveer Singh, Tom Hanks",Canada,"December 05, 2019",2015,PG,8 Seasons,"Action, Romance, Sci-Fi",A gripping story of ambition and betrayal.
+s1028,TV Show,Rise Legacy,James Cameron,,Spain,"April 05, 2015",1999,TV-MA,7 Seasons,"Documentary, Adventure",A deep dive into human relationships.
+s1029,TV Show,Dark Code,Sanjay Leela Bhansali,"Ranveer Singh, Alia Bhatt",Germany,"May 26, 2011",2004,R,9 Seasons,"Adventure, Action, Sci-Fi",An emotional journey of love and sacrifice.
+s1030,TV Show,Journey Shadow,Greta Gerwig,"Scarlett Johansson, Emma Stone, Leonardo DiCaprio",South Korea,"October 11, 2019",2013,TV-MA,7 Seasons,Sci-Fi,An emotional journey of love and sacrifice.
+s1031,Movie,Secrets Legacy,Martin Scorsese,"Deepika Padukone, Alia Bhatt, Ranveer Singh",Italy,"November 02, 2015",1995,TV-MA,114 min,Comedy,A mysterious plot that keeps you guessing.
+s1032,Movie,Dark Dark,Sanjay Leela Bhansali,"Chris Hemsworth, Shah Rukh Khan",Canada,"September 12, 2010",2009,TV-14,91 min,"Crime, Comedy, Thriller",A thrilling adventure filled with suspense.
+s1033,Movie,Shadow Mystery,Greta Gerwig,"Tom Hanks, Shah Rukh Khan, Ranveer Singh, Leonardo DiCaprio",France,"December 24, 2022",2022,TV-MA,171 min,"Drama, Documentary, Horror",A mysterious plot that keeps you guessing.
+s1034,TV Show,Game Dream,Greta Gerwig,"Alia Bhatt, Robert Downey Jr.",Turkey,"July 19, 2011",2009,R,3 Seasons,"Adventure, Romance, Sci-Fi",A deep dive into human relationships.
+s1035,TV Show,Rise Legacy,Rajkumar Hirani,"Tom Hanks, Chris Hemsworth, Alia Bhatt",Italy,"April 16, 2023",2022,R,4 Seasons,"Romance, Documentary",A thrilling adventure filled with suspense.
+s1036,TV Show,Shadow Game,Rajkumar Hirani,"Chris Hemsworth, Emma Stone, Tom Hanks",Australia,"June 20, 2022",2017,TV-MA,2 Seasons,"Action, Horror",A mysterious plot that keeps you guessing.
+s1037,Movie,Dream Power,James Cameron,"Emma Stone, Robert Downey Jr., Ranveer Singh",France,"November 13, 2016",2004,TV-MA,162 min,Documentary,A gripping story of ambition and betrayal.
+s1038,Movie,Dark War,Sanjay Leela Bhansali,"Ranveer Singh, Deepika Padukone, Shah Rukh Khan, Alia Bhatt",Canada,"April 19, 2014",2006,TV-MA,160 min,"Thriller, Romance, Drama",A gripping story of ambition and betrayal.
+s1039,TV Show,Dream Code,Rajkumar Hirani,"Deepika Padukone, Chris Hemsworth, Emma Stone, Tom Hanks",United States,"October 31, 2012",2003,R,2 Seasons,Horror,A deep dive into human relationships.
+s1040,Movie,Dream Dream,,"Deepika Padukone, Shah Rukh Khan, Tom Hanks, Leonardo DiCaprio",Spain,"December 10, 2022",2014,PG,98 min,"Horror, Sci-Fi, Adventure",A thrilling adventure filled with suspense.
+s1041,TV Show,Power Power,,"Tom Hanks, Ranveer Singh",India,"November 06, 2016",2000,PG,2 Seasons,Drama,A deep dive into human relationships.
+s1042,TV Show,Journey Rise,,"Chris Hemsworth, Shah Rukh Khan, Tom Hanks",Mexico,"April 27, 2023",2020,G,4 Seasons,"Comedy, Adventure",An emotional journey of love and sacrifice.
+s1043,Movie,Code Love,,"Ranveer Singh, Deepika Padukone, Chris Hemsworth",Brazil,"December 17, 2015",2004,TV-14,134 min,"Sci-Fi, Crime, Comedy",A powerful tale of survival and courage.
+s1044,Movie,War Legacy,Christopher Nolan,,Turkey,"September 10, 2019",2013,TV-MA,167 min,"Romance, Drama, Thriller",A deep dive into human relationships.
+s1045,TV Show,Love Power,Anurag Kashyap,"Robert Downey Jr., Alia Bhatt, Ranveer Singh",India,"March 28, 2016",2000,G,8 Seasons,"Horror, Adventure",A gripping story of ambition and betrayal.
+s1046,TV Show,Legacy Rise,Greta Gerwig,"Emma Stone, Chris Hemsworth",Canada,"December 23, 2011",2011,R,8 Seasons,Action,A thrilling adventure filled with suspense.
+s1047,Movie,Journey Mystery,Rajkumar Hirani,,Mexico,"June 17, 2016",2002,TV-14,140 min,Adventure,A deep dive into human relationships.
+s1048,Movie,Code Mystery,Rajkumar Hirani,"Chris Hemsworth, Deepika Padukone",France,"January 15, 2015",2008,R,101 min,"Adventure, Thriller",A deep dive into human relationships.
+s1049,Movie,Game War,Rajkumar Hirani,"Robert Downey Jr., Emma Stone, Deepika Padukone",France,"June 12, 2023",2018,PG,144 min,"Sci-Fi, Thriller, Crime",A powerful tale of survival and courage.
+s1050,TV Show,Legacy Game,Greta Gerwig,"Tom Hanks, Ranveer Singh, Alia Bhatt",Mexico,"September 28, 2017",2008,,8 Seasons,"Horror, Crime, Thriller",A deep dive into human relationships.
+s1051,Movie,Game Power,Rajkumar Hirani,"Shah Rukh Khan, Emma Stone, Chris Hemsworth",,"October 31, 2012",1999,G,89 min,Sci-Fi,A thrilling adventure filled with suspense.
+s1052,TV Show,War Secrets,Martin Scorsese,"Alia Bhatt, Robert Downey Jr., Chris Hemsworth, Ranveer Singh",South Korea,"December 24, 2023",1997,G,5 Seasons,Comedy,A deep dive into human relationships.
+s1053,Movie,War Code,Steven Spielberg,"Leonardo DiCaprio, Robert Downey Jr.",France,"March 19, 2024",2006,PG-13,101 min,"Horror, Thriller, Adventure",An emotional journey of love and sacrifice.
+s1054,Movie,Code Secrets,Quentin Tarantino,"Scarlett Johansson, Tom Hanks, Chris Hemsworth, Robert Downey Jr.",France,"September 02, 2023",2016,,172 min,"Romance, Adventure",An emotional journey of love and sacrifice.
+s1055,Movie,Legacy Power,Greta Gerwig,"Deepika Padukone, Tom Hanks, Alia Bhatt",India,"November 28, 2019",2002,TV-14,143 min,"Romance, Drama",A mysterious plot that keeps you guessing.
+s1056,TV Show,Shadow Power,Christopher Nolan,"Chris Hemsworth, Deepika Padukone, Tom Hanks, Emma Stone",Canada,"February 27, 2016",2015,TV-14,3 Seasons,"Comedy, Drama, Romance",A deep dive into human relationships.
+s1057,Movie,Legacy War,Zoya Akhtar,"Scarlett Johansson, Tom Hanks, Ranveer Singh",Indonesia,"December 31, 2022",2006,TV-14,176 min,Romance,A deep dive into human relationships.
+s1058,TV Show,Night Empire,Rajkumar Hirani,"Alia Bhatt, Emma Stone",Mexico,"August 06, 2017",2007,,9 Seasons,Sci-Fi,A thrilling adventure filled with suspense.
+s1059,TV Show,Secrets Code,Martin Scorsese,"Chris Hemsworth, Leonardo DiCaprio",Japan,"February 10, 2023",2005,PG-13,2 Seasons,"Sci-Fi, Romance, Horror",A gripping story of ambition and betrayal.
+s1060,Movie,Shadow Rise,Rajkumar Hirani,,United Kingdom,"January 07, 2011",2007,G,165 min,"Adventure, Horror, Thriller",A deep dive into human relationships.
+s1061,Movie,Power Secrets,Zoya Akhtar,,Italy,"December 22, 2020",2009,TV-14,82 min,"Documentary, Adventure, Crime",A gripping story of ambition and betrayal.
+s1062,TV Show,Dark Empire,Anurag Kashyap,,Australia,"March 10, 2016",2014,TV-MA,6 Seasons,Thriller,A powerful tale of survival and courage.
+s1063,Movie,Code Night,Sanjay Leela Bhansali,"Robert Downey Jr., Scarlett Johansson",South Korea,"July 17, 2011",1995,PG-13,86 min,"Romance, Thriller, Comedy",A mysterious plot that keeps you guessing.
+s1064,Movie,Shadow Legacy,Quentin Tarantino,"Scarlett Johansson, Deepika Padukone",Brazil,"December 15, 2012",2008,G,78 min,"Sci-Fi, Documentary",A powerful tale of survival and courage.
+s1065,Movie,Game Dark,Christopher Nolan,"Emma Stone, Deepika Padukone, Chris Hemsworth, Robert Downey Jr.",United States,"February 20, 2020",2010,R,157 min,Sci-Fi,A mysterious plot that keeps you guessing.
+s1066,TV Show,Mystery Empire,Steven Spielberg,,Australia,"August 26, 2011",2005,PG,9 Seasons,"Sci-Fi, Adventure",A powerful tale of survival and courage.
+s1067,TV Show,Night War,James Cameron,"Alia Bhatt, Chris Hemsworth",Spain,"March 23, 2012",2005,R,7 Seasons,"Comedy, Documentary, Horror",A thrilling adventure filled with suspense.
+s1068,TV Show,Love Dream,Rajkumar Hirani,,Spain,"May 25, 2018",1998,TV-14,3 Seasons,"Drama, Adventure, Documentary",A mysterious plot that keeps you guessing.
+s1069,Movie,Legacy Code,Greta Gerwig,"Leonardo DiCaprio, Deepika Padukone, Emma Stone, Scarlett Johansson",Japan,"March 20, 2019",2001,R,98 min,Documentary,A powerful tale of survival and courage.
+s1070,TV Show,Night Rise,Greta Gerwig,"Ranveer Singh, Emma Stone, Leonardo DiCaprio, Deepika Padukone",Turkey,"July 30, 2012",2003,,5 Seasons,"Romance, Documentary, Adventure",A gripping story of ambition and betrayal.
+s1071,Movie,Power Dream,Steven Spielberg,"Shah Rukh Khan, Emma Stone",Spain,"March 19, 2013",2009,TV-14,109 min,"Documentary, Comedy, Drama",An emotional journey of love and sacrifice.
+s1072,Movie,Shadow Dream,,"Chris Hemsworth, Ranveer Singh, Alia Bhatt",Mexico,"November 10, 2023",2011,R,84 min,"Crime, Sci-Fi",A powerful tale of survival and courage.
+s1073,TV Show,Dark Secrets,Christopher Nolan,,Canada,"January 08, 2011",1999,TV-14,6 Seasons,Drama,A deep dive into human relationships.
+s1074,TV Show,Love Secrets,Quentin Tarantino,"Robert Downey Jr., Shah Rukh Khan, Alia Bhatt, Chris Hemsworth",Spain,"December 10, 2013",1995,TV-MA,6 Seasons,"Horror, Crime, Adventure",A thrilling adventure filled with suspense.
+s1075,Movie,Shadow Legacy,Sanjay Leela Bhansali,"Robert Downey Jr., Shah Rukh Khan, Alia Bhatt, Chris Hemsworth",Spain,"February 01, 2019",2013,TV-MA,120 min,"Documentary, Action",A thrilling adventure filled with suspense.
+s1076,Movie,Game Dream,James Cameron,"Robert Downey Jr., Scarlett Johansson, Tom Hanks",France,"September 18, 2011",2001,PG-13,167 min,"Comedy, Thriller, Sci-Fi",A deep dive into human relationships.
+s1077,TV Show,Dream Dream,Martin Scorsese,"Robert Downey Jr., Scarlett Johansson, Chris Hemsworth, Leonardo DiCaprio",Australia,"August 30, 2022",2004,PG,1 Season,"Adventure, Comedy",A thrilling adventure filled with suspense.
+s1078,TV Show,Shadow Shadow,Zoya Akhtar,,Turkey,"February 20, 2020",1997,PG,7 Seasons,"Crime, Adventure",A mysterious plot that keeps you guessing.
+s1079,Movie,Mystery Night,Quentin Tarantino,"Emma Stone, Scarlett Johansson, Leonardo DiCaprio",Mexico,"February 02, 2020",2005,TV-MA,134 min,"Thriller, Drama, Action",A mysterious plot that keeps you guessing.
+s1080,TV Show,Game Game,Martin Scorsese,"Alia Bhatt, Ranveer Singh, Robert Downey Jr.",United States,"November 09, 2019",2015,TV-MA,6 Seasons,Adventure,A mysterious plot that keeps you guessing.
+s1081,TV Show,Rise War,Sanjay Leela Bhansali,"Shah Rukh Khan, Scarlett Johansson, Robert Downey Jr.",Australia,"May 16, 2016",2016,PG,2 Seasons,"Adventure, Horror",A mysterious plot that keeps you guessing.
+s1082,TV Show,Dream War,James Cameron,,Japan,"November 12, 2012",2006,,5 Seasons,Action,A thrilling adventure filled with suspense.
+s1083,TV Show,Dark Love,Zoya Akhtar,"Emma Stone, Ranveer Singh",Indonesia,"April 22, 2014",2011,,6 Seasons,"Thriller, Horror, Crime",An emotional journey of love and sacrifice.
+s1084,Movie,Night Mystery,Anurag Kashyap,,Brazil,"January 05, 2024",2002,PG,106 min,"Sci-Fi, Action, Adventure",A thrilling adventure filled with suspense.
+s1085,TV Show,Legacy Dream,Anurag Kashyap,"Alia Bhatt, Emma Stone, Ranveer Singh",Turkey,"May 09, 2014",2001,PG-13,5 Seasons,Sci-Fi,A thrilling adventure filled with suspense.
+s1086,Movie,Code Empire,Steven Spielberg,"Scarlett Johansson, Alia Bhatt, Shah Rukh Khan, Chris Hemsworth",Indonesia,"July 28, 2021",2006,R,76 min,"Adventure, Documentary",An emotional journey of love and sacrifice.
+s1087,TV Show,Legacy Dark,,"Robert Downey Jr., Scarlett Johansson, Emma Stone, Leonardo DiCaprio",Turkey,"October 31, 2011",2010,PG-13,8 Seasons,"Crime, Drama",A gripping story of ambition and betrayal.
+s1088,Movie,Dark Code,Sanjay Leela Bhansali,"Deepika Padukone, Tom Hanks",United States,"September 28, 2015",2002,PG,128 min,Comedy,A deep dive into human relationships.
+s1089,Movie,Game Power,Steven Spielberg,"Ranveer Singh, Robert Downey Jr.",Spain,"March 04, 2024",2000,TV-MA,137 min,"Comedy, Adventure",A powerful tale of survival and courage.
+s1090,Movie,Code Journey,,"Deepika Padukone, Leonardo DiCaprio, Robert Downey Jr.",Germany,"October 04, 2018",2002,G,83 min,"Documentary, Thriller, Drama",A thrilling adventure filled with suspense.
+s1091,TV Show,Love Code,Anurag Kashyap,"Scarlett Johansson, Ranveer Singh, Shah Rukh Khan",Italy,"June 01, 2024",1996,TV-MA,4 Seasons,Documentary,A thrilling adventure filled with suspense.
+s1092,TV Show,Journey Rise,,"Robert Downey Jr., Leonardo DiCaprio, Ranveer Singh",Mexico,"March 07, 2022",2006,R,8 Seasons,"Documentary, Thriller",A deep dive into human relationships.
+s1093,TV Show,Mystery Night,Rajkumar Hirani,"Alia Bhatt, Scarlett Johansson",Germany,"March 29, 2018",1998,G,5 Seasons,"Sci-Fi, Horror",An emotional journey of love and sacrifice.
+s1094,TV Show,Journey Shadow,Martin Scorsese,"Deepika Padukone, Leonardo DiCaprio, Shah Rukh Khan",Spain,"November 19, 2017",2006,G,3 Seasons,Thriller,A powerful tale of survival and courage.
+s1095,TV Show,Love Empire,Martin Scorsese,"Leonardo DiCaprio, Scarlett Johansson, Chris Hemsworth, Emma Stone",Mexico,"October 13, 2010",1997,PG,6 Seasons,"Documentary, Romance",An emotional journey of love and sacrifice.
+s1096,Movie,War Love,Greta Gerwig,"Deepika Padukone, Ranveer Singh",Canada,"August 01, 2010",2004,R,95 min,Thriller,A gripping story of ambition and betrayal.
+s1097,TV Show,Mystery War,Rajkumar Hirani,"Robert Downey Jr., Shah Rukh Khan, Deepika Padukone",Turkey,"November 15, 2013",2000,G,3 Seasons,"Adventure, Action",A gripping story of ambition and betrayal.
+s1098,Movie,Dark Night,Martin Scorsese,"Chris Hemsworth, Emma Stone, Scarlett Johansson",India,"February 11, 2013",1997,G,162 min,"Adventure, Horror",A deep dive into human relationships.
+s1099,Movie,Legacy Dream,,"Robert Downey Jr., Scarlett Johansson, Emma Stone, Alia Bhatt",Spain,"October 23, 2012",2011,TV-MA,176 min,Adventure,An emotional journey of love and sacrifice.
+s1100,TV Show,Love Legacy,Quentin Tarantino,"Deepika Padukone, Shah Rukh Khan, Ranveer Singh, Emma Stone",Japan,"September 10, 2013",2003,TV-14,10 Seasons,"Comedy, Adventure, Thriller",A powerful tale of survival and courage.
+s1101,Movie,Dream Power,Sanjay Leela Bhansali,"Leonardo DiCaprio, Ranveer Singh, Shah Rukh Khan, Emma Stone",Mexico,"November 03, 2013",2013,PG-13,168 min,"Horror, Drama, Sci-Fi",A mysterious plot that keeps you guessing.
+s1102,TV Show,Rise Journey,Greta Gerwig,"Leonardo DiCaprio, Scarlett Johansson",Italy,"May 25, 2024",2009,PG,3 Seasons,"Documentary, Crime",A deep dive into human relationships.
+s1103,Movie,Game Game,Quentin Tarantino,"Chris Hemsworth, Tom Hanks, Scarlett Johansson",France,"April 24, 2018",2007,R,101 min,Documentary,A powerful tale of survival and courage.
+s1104,TV Show,Night Love,James Cameron,"Chris Hemsworth, Leonardo DiCaprio, Shah Rukh Khan",Japan,"April 05, 2014",2009,PG-13,10 Seasons,"Drama, Crime",A thrilling adventure filled with suspense.
+s1105,TV Show,Mystery Code,Anurag Kashyap,"Shah Rukh Khan, Alia Bhatt",France,"May 27, 2023",2018,R,6 Seasons,Horror,A gripping story of ambition and betrayal.
+s1106,Movie,Game Rise,,"Deepika Padukone, Shah Rukh Khan, Scarlett Johansson, Leonardo DiCaprio",Mexico,"February 17, 2018",2005,TV-14,166 min,Action,A powerful tale of survival and courage.
+s1107,TV Show,Shadow Shadow,,"Emma Stone, Chris Hemsworth, Scarlett Johansson",Japan,"March 20, 2021",1999,PG,6 Seasons,Horror,A powerful tale of survival and courage.
+s1108,TV Show,Legacy Game,James Cameron,"Deepika Padukone, Chris Hemsworth, Leonardo DiCaprio, Scarlett Johansson",India,"April 26, 2023",2008,G,1 Season,"Sci-Fi, Romance, Action",A mysterious plot that keeps you guessing.
+s1109,Movie,Journey Love,Sanjay Leela Bhansali,"Scarlett Johansson, Tom Hanks, Leonardo DiCaprio",Brazil,"February 02, 2023",1998,R,110 min,"Thriller, Horror",A mysterious plot that keeps you guessing.
+s1110,Movie,Game Night,Anurag Kashyap,"Leonardo DiCaprio, Scarlett Johansson, Tom Hanks, Deepika Padukone",Australia,"March 16, 2019",2010,TV-14,92 min,"Adventure, Documentary",A powerful tale of survival and courage.
+s1111,TV Show,Night War,Anurag Kashyap,"Deepika Padukone, Emma Stone",France,"June 05, 2024",2019,PG-13,8 Seasons,"Sci-Fi, Documentary",A powerful tale of survival and courage.
+s1112,TV Show,Empire Power,Greta Gerwig,"Robert Downey Jr., Scarlett Johansson, Deepika Padukone",,"June 15, 2016",1997,R,5 Seasons,"Sci-Fi, Action, Adventure",A powerful tale of survival and courage.
+s1113,TV Show,War Rise,Sanjay Leela Bhansali,"Tom Hanks, Leonardo DiCaprio",Japan,"August 10, 2022",2002,TV-MA,2 Seasons,"Documentary, Sci-Fi",A gripping story of ambition and betrayal.
+s1114,Movie,Game Mystery,Anurag Kashyap,"Deepika Padukone, Robert Downey Jr.",United States,"February 12, 2010",1997,PG-13,138 min,"Drama, Thriller, Horror",An emotional journey of love and sacrifice.
+s1115,Movie,Night Journey,Zoya Akhtar,"Deepika Padukone, Shah Rukh Khan",Germany,"November 27, 2018",2004,G,139 min,"Sci-Fi, Thriller, Crime",A thrilling adventure filled with suspense.
+s1116,Movie,Legacy Love,Zoya Akhtar,"Robert Downey Jr., Deepika Padukone",Mexico,"July 11, 2012",2001,G,121 min,"Adventure, Documentary",A gripping story of ambition and betrayal.
+s1117,TV Show,Love Love,Quentin Tarantino,,Italy,"February 21, 2012",2003,TV-14,10 Seasons,"Crime, Drama, Romance",A mysterious plot that keeps you guessing.
+s1118,TV Show,Shadow Dream,Zoya Akhtar,"Emma Stone, Deepika Padukone, Shah Rukh Khan, Robert Downey Jr.",France,"April 20, 2015",2006,PG-13,3 Seasons,"Thriller, Sci-Fi",A mysterious plot that keeps you guessing.
+s1119,TV Show,War Game,James Cameron,"Tom Hanks, Shah Rukh Khan",Japan,"April 30, 2019",2017,PG,2 Seasons,Adventure,A powerful tale of survival and courage.
+s1120,Movie,Game Love,James Cameron,"Tom Hanks, Chris Hemsworth, Shah Rukh Khan, Deepika Padukone",United States,"November 05, 2022",2009,R,128 min,"Drama, Adventure, Sci-Fi",A mysterious plot that keeps you guessing.
+s1121,TV Show,Secrets Rise,Quentin Tarantino,"Alia Bhatt, Robert Downey Jr.",Japan,"June 28, 2010",1996,TV-MA,8 Seasons,Romance,A deep dive into human relationships.
+s1122,Movie,Night Dream,Greta Gerwig,"Chris Hemsworth, Alia Bhatt, Emma Stone",Australia,"January 14, 2013",2012,TV-14,85 min,Adventure,A deep dive into human relationships.
+s1123,Movie,Code Shadow,Zoya Akhtar,"Emma Stone, Alia Bhatt, Ranveer Singh, Chris Hemsworth",Italy,"December 30, 2014",2006,PG-13,162 min,Drama,A mysterious plot that keeps you guessing.
+s1124,TV Show,Night Mystery,Christopher Nolan,"Shah Rukh Khan, Leonardo DiCaprio",Australia,"October 17, 2023",2017,PG-13,1 Season,"Sci-Fi, Action",A powerful tale of survival and courage.
+s1125,Movie,Love Game,Quentin Tarantino,"Ranveer Singh, Robert Downey Jr., Emma Stone, Shah Rukh Khan",United Kingdom,"April 08, 2011",2011,TV-14,105 min,Adventure,A powerful tale of survival and courage.
+s1126,Movie,Dream Secrets,Christopher Nolan,"Alia Bhatt, Emma Stone, Robert Downey Jr., Chris Hemsworth",United Kingdom,"January 16, 2024",2004,PG,130 min,Action,A thrilling adventure filled with suspense.
+s1127,Movie,Mystery Shadow,Greta Gerwig,"Alia Bhatt, Tom Hanks",Germany,"May 21, 2020",2015,R,178 min,"Comedy, Adventure",A mysterious plot that keeps you guessing.
+s1128,Movie,Rise Secrets,Sanjay Leela Bhansali,,Mexico,"February 27, 2011",2001,TV-14,108 min,Action,An emotional journey of love and sacrifice.
+s1129,Movie,Mystery Dark,Quentin Tarantino,"Emma Stone, Robert Downey Jr.",Spain,"September 28, 2020",2009,TV-14,109 min,"Documentary, Adventure",A deep dive into human relationships.
+s1130,TV Show,Night War,Martin Scorsese,"Robert Downey Jr., Alia Bhatt, Leonardo DiCaprio",Canada,"March 18, 2012",1999,,9 Seasons,"Crime, Horror, Romance",An emotional journey of love and sacrifice.
+s1131,Movie,Dark Secrets,Quentin Tarantino,"Robert Downey Jr., Deepika Padukone, Chris Hemsworth, Ranveer Singh",Italy,"May 26, 2017",2009,TV-14,91 min,Adventure,A deep dive into human relationships.
+s1132,Movie,Dream Shadow,Rajkumar Hirani,"Leonardo DiCaprio, Ranveer Singh, Alia Bhatt, Shah Rukh Khan",Canada,"February 28, 2022",1997,TV-MA,97 min,"Sci-Fi, Documentary, Drama",A powerful tale of survival and courage.
+s1133,TV Show,Journey Shadow,,"Leonardo DiCaprio, Emma Stone",Japan,"October 14, 2024",2004,,7 Seasons,Comedy,A gripping story of ambition and betrayal.
+s1134,Movie,Dark Power,Martin Scorsese,"Shah Rukh Khan, Robert Downey Jr., Alia Bhatt",Canada,"May 29, 2015",2002,TV-MA,153 min,"Drama, Comedy, Horror",A deep dive into human relationships.
+s1135,TV Show,Journey Shadow,Steven Spielberg,,Australia,"May 25, 2022",2020,TV-MA,9 Seasons,Action,An emotional journey of love and sacrifice.
+s1136,TV Show,Shadow Mystery,,"Ranveer Singh, Leonardo DiCaprio, Scarlett Johansson, Alia Bhatt",Canada,"January 30, 2016",2013,G,7 Seasons,Romance,An emotional journey of love and sacrifice.
+s1137,Movie,Code Code,James Cameron,"Scarlett Johansson, Shah Rukh Khan, Robert Downey Jr., Leonardo DiCaprio",Canada,"September 17, 2022",2021,PG,168 min,"Crime, Horror, Documentary",A gripping story of ambition and betrayal.
+s1138,TV Show,Journey Dark,Greta Gerwig,"Ranveer Singh, Alia Bhatt, Shah Rukh Khan, Emma Stone",Mexico,"February 08, 2020",2002,TV-MA,5 Seasons,Horror,A mysterious plot that keeps you guessing.
+s1139,Movie,Legacy Legacy,Christopher Nolan,"Robert Downey Jr., Deepika Padukone, Shah Rukh Khan",United Kingdom,"September 27, 2018",2008,PG,135 min,"Comedy, Drama",A gripping story of ambition and betrayal.
+s1140,TV Show,Empire Power,Martin Scorsese,"Deepika Padukone, Alia Bhatt",India,"June 07, 2022",2018,PG-13,10 Seasons,"Thriller, Horror, Crime",An emotional journey of love and sacrifice.
+s1141,TV Show,Rise Journey,Steven Spielberg,"Deepika Padukone, Chris Hemsworth, Shah Rukh Khan",Canada,"October 02, 2016",2015,PG,4 Seasons,"Comedy, Thriller",A thrilling adventure filled with suspense.
+s1142,Movie,Legacy Code,Martin Scorsese,"Ranveer Singh, Scarlett Johansson, Deepika Padukone",Brazil,"November 16, 2018",2001,PG-13,120 min,"Romance, Sci-Fi",A powerful tale of survival and courage.
+s1143,Movie,Secrets Rise,Greta Gerwig,"Tom Hanks, Emma Stone, Scarlett Johansson, Robert Downey Jr.",United States,"April 23, 2017",2009,PG-13,126 min,"Comedy, Horror",A mysterious plot that keeps you guessing.
+s1144,TV Show,Dream Rise,Steven Spielberg,"Shah Rukh Khan, Chris Hemsworth, Emma Stone",Japan,"February 14, 2013",2011,G,7 Seasons,"Drama, Documentary, Comedy",A gripping story of ambition and betrayal.
+s1145,Movie,Dream Legacy,Sanjay Leela Bhansali,,Australia,"October 01, 2024",2015,TV-14,171 min,"Comedy, Drama",A gripping story of ambition and betrayal.
+s1146,TV Show,Game War,Sanjay Leela Bhansali,"Chris Hemsworth, Robert Downey Jr.",Mexico,"December 24, 2014",2013,PG-13,6 Seasons,Sci-Fi,A gripping story of ambition and betrayal.
+s1147,TV Show,Mystery Empire,Steven Spielberg,"Chris Hemsworth, Tom Hanks, Ranveer Singh",India,"May 01, 2019",2009,R,6 Seasons,Romance,A gripping story of ambition and betrayal.
+s1148,Movie,Code Legacy,Steven Spielberg,"Tom Hanks, Emma Stone, Scarlett Johansson, Deepika Padukone",Japan,"July 05, 2010",2008,PG-13,172 min,"Thriller, Crime",A mysterious plot that keeps you guessing.
+s1149,TV Show,Shadow War,Quentin Tarantino,"Alia Bhatt, Leonardo DiCaprio, Tom Hanks",Mexico,"November 15, 2018",2017,TV-MA,10 Seasons,Adventure,An emotional journey of love and sacrifice.
+s1150,TV Show,Dark Journey,Anurag Kashyap,"Robert Downey Jr., Alia Bhatt, Emma Stone, Deepika Padukone",Germany,"April 24, 2017",2009,G,5 Seasons,"Crime, Comedy, Thriller",A thrilling adventure filled with suspense.
+s1151,Movie,Rise Empire,Steven Spielberg,"Ranveer Singh, Scarlett Johansson, Alia Bhatt",Italy,"May 09, 2015",2015,G,92 min,"Thriller, Sci-Fi, Romance",An emotional journey of love and sacrifice.
+s1152,Movie,Code Journey,Martin Scorsese,"Scarlett Johansson, Tom Hanks, Alia Bhatt",Japan,"January 21, 2017",2015,G,132 min,"Sci-Fi, Crime",An emotional journey of love and sacrifice.
+s1153,Movie,Shadow Night,Zoya Akhtar,,France,"September 06, 2022",2000,PG,165 min,"Adventure, Crime",A gripping story of ambition and betrayal.
+s1154,Movie,Night Game,Martin Scorsese,"Chris Hemsworth, Emma Stone",Spain,"January 04, 2016",1998,G,166 min,Romance,A gripping story of ambition and betrayal.
+s1155,TV Show,Legacy Code,Anurag Kashyap,"Tom Hanks, Ranveer Singh",South Korea,"November 23, 2015",2006,PG,7 Seasons,Crime,An emotional journey of love and sacrifice.
+s1156,Movie,Night Shadow,James Cameron,"Scarlett Johansson, Robert Downey Jr., Deepika Padukone, Ranveer Singh",Turkey,"August 23, 2014",2011,G,174 min,Thriller,A deep dive into human relationships.
+s1157,Movie,Code Dream,Steven Spielberg,"Robert Downey Jr., Tom Hanks, Alia Bhatt, Emma Stone",Australia,"March 21, 2016",2003,R,127 min,Comedy,A deep dive into human relationships.
+s1158,TV Show,Journey Journey,Christopher Nolan,"Shah Rukh Khan, Chris Hemsworth, Robert Downey Jr., Alia Bhatt",Japan,"April 12, 2018",2007,R,4 Seasons,"Romance, Documentary",A thrilling adventure filled with suspense.
+s1159,TV Show,Power Love,Anurag Kashyap,"Leonardo DiCaprio, Ranveer Singh, Shah Rukh Khan, Robert Downey Jr.",Italy,"April 11, 2022",1995,PG-13,8 Seasons,"Drama, Horror",An emotional journey of love and sacrifice.
+s1160,Movie,Rise Love,Zoya Akhtar,,India,"July 30, 2024",2006,G,91 min,Horror,A mysterious plot that keeps you guessing.
+s1161,TV Show,Secrets Dream,,,India,"April 03, 2015",1999,PG,8 Seasons,Drama,A mysterious plot that keeps you guessing.
+s1162,TV Show,Code Secrets,Anurag Kashyap,,Brazil,"September 14, 2012",1998,TV-14,5 Seasons,Horror,An emotional journey of love and sacrifice.
+s1163,Movie,Game Power,,"Robert Downey Jr., Tom Hanks, Scarlett Johansson",South Korea,"July 15, 2011",2009,TV-MA,82 min,Comedy,A powerful tale of survival and courage.
+s1164,TV Show,Secrets Legacy,Quentin Tarantino,"Tom Hanks, Emma Stone",Brazil,"November 19, 2017",2014,G,1 Season,"Romance, Action, Adventure",A mysterious plot that keeps you guessing.
+s1165,TV Show,Dream Shadow,Quentin Tarantino,"Tom Hanks, Chris Hemsworth",India,"August 18, 2016",2011,TV-MA,6 Seasons,"Thriller, Horror",A powerful tale of survival and courage.
+s1166,TV Show,Game Dream,Anurag Kashyap,"Leonardo DiCaprio, Shah Rukh Khan",,"March 13, 2018",2001,,1 Season,"Adventure, Romance",A mysterious plot that keeps you guessing.
+s1167,TV Show,War Secrets,,"Scarlett Johansson, Deepika Padukone, Shah Rukh Khan, Ranveer Singh",Indonesia,"July 02, 2019",2001,PG-13,9 Seasons,"Horror, Comedy",A thrilling adventure filled with suspense.
+s1168,TV Show,Shadow Dark,,"Ranveer Singh, Leonardo DiCaprio, Deepika Padukone",Australia,"May 09, 2015",2000,G,3 Seasons,"Drama, Thriller, Sci-Fi",A thrilling adventure filled with suspense.
+s1169,TV Show,Legacy Love,Zoya Akhtar,"Leonardo DiCaprio, Robert Downey Jr.",France,"September 29, 2013",2011,G,10 Seasons,"Comedy, Sci-Fi, Adventure",A powerful tale of survival and courage.
+s1170,TV Show,Journey Code,Martin Scorsese,"Ranveer Singh, Shah Rukh Khan",Japan,"March 31, 2011",1995,,1 Season,Drama,A deep dive into human relationships.
+s1171,TV Show,Mystery Love,Christopher Nolan,"Alia Bhatt, Tom Hanks, Robert Downey Jr., Shah Rukh Khan",Brazil,"August 04, 2018",2005,TV-MA,10 Seasons,"Comedy, Adventure",A mysterious plot that keeps you guessing.
+s1172,Movie,Dark Night,Christopher Nolan,"Chris Hemsworth, Deepika Padukone",France,"January 09, 2014",2005,R,71 min,"Action, Romance",A powerful tale of survival and courage.
+s1173,TV Show,Dark Journey,Anurag Kashyap,"Emma Stone, Tom Hanks",Indonesia,"December 20, 2023",2008,,9 Seasons,"Drama, Documentary",A gripping story of ambition and betrayal.
+s1174,TV Show,Empire Dark,Quentin Tarantino,"Scarlett Johansson, Deepika Padukone",Indonesia,"November 24, 2016",2002,PG,7 Seasons,"Documentary, Sci-Fi, Comedy",A powerful tale of survival and courage.
+s1175,Movie,Love Dream,Rajkumar Hirani,"Alia Bhatt, Scarlett Johansson",France,"May 03, 2021",2005,R,159 min,"Documentary, Crime, Sci-Fi",A thrilling adventure filled with suspense.
+s1176,Movie,Dark Love,Sanjay Leela Bhansali,"Scarlett Johansson, Chris Hemsworth",Spain,"September 04, 2011",1998,PG-13,127 min,"Sci-Fi, Romance",A gripping story of ambition and betrayal.
+s1177,Movie,Night Dream,Sanjay Leela Bhansali,,Germany,"July 15, 2013",1999,PG-13,115 min,"Adventure, Drama",A mysterious plot that keeps you guessing.
+s1178,TV Show,Code Love,,"Emma Stone, Ranveer Singh, Tom Hanks",India,"November 02, 2015",1999,TV-MA,4 Seasons,Action,A deep dive into human relationships.
+s1179,TV Show,Dream Empire,Zoya Akhtar,"Leonardo DiCaprio, Shah Rukh Khan",Australia,"February 20, 2024",2009,TV-MA,6 Seasons,Drama,A deep dive into human relationships.
+s1180,Movie,Mystery Power,Greta Gerwig,"Alia Bhatt, Scarlett Johansson, Robert Downey Jr.",United Kingdom,"October 08, 2013",2003,PG-13,74 min,"Crime, Action, Romance",A deep dive into human relationships.
+s1181,TV Show,Journey Shadow,,"Tom Hanks, Emma Stone, Ranveer Singh",Mexico,"May 09, 2022",2012,R,6 Seasons,"Adventure, Sci-Fi",A thrilling adventure filled with suspense.
+s1182,TV Show,Rise Love,,"Deepika Padukone, Leonardo DiCaprio",Italy,"September 17, 2018",2011,PG,4 Seasons,Comedy,An emotional journey of love and sacrifice.
+s1183,Movie,Game Code,Christopher Nolan,"Ranveer Singh, Alia Bhatt",Turkey,"December 24, 2015",2000,PG,110 min,"Documentary, Drama, Crime",A powerful tale of survival and courage.
+s1184,Movie,Dark Code,Anurag Kashyap,"Chris Hemsworth, Leonardo DiCaprio",Canada,"August 18, 2022",2014,PG,131 min,Documentary,A powerful tale of survival and courage.
+s1185,Movie,Legacy War,Martin Scorsese,,Brazil,"December 04, 2012",1999,PG,180 min,"Comedy, Documentary",A mysterious plot that keeps you guessing.
+s1186,TV Show,Empire Legacy,Steven Spielberg,"Alia Bhatt, Chris Hemsworth, Robert Downey Jr., Shah Rukh Khan",Japan,"February 22, 2023",2017,PG,6 Seasons,Crime,An emotional journey of love and sacrifice.
+s1187,TV Show,War War,Steven Spielberg,"Ranveer Singh, Alia Bhatt, Leonardo DiCaprio, Shah Rukh Khan",Indonesia,"November 18, 2016",2014,PG,2 Seasons,"Thriller, Documentary",A mysterious plot that keeps you guessing.
+s1188,Movie,Legacy Legacy,Rajkumar Hirani,"Robert Downey Jr., Chris Hemsworth, Leonardo DiCaprio, Scarlett Johansson",Brazil,"May 04, 2015",1997,TV-MA,162 min,Drama,A deep dive into human relationships.
+s1189,TV Show,Love Mystery,Greta Gerwig,"Shah Rukh Khan, Chris Hemsworth, Tom Hanks",India,"May 31, 2019",1996,TV-14,5 Seasons,Comedy,A thrilling adventure filled with suspense.
+s1190,Movie,Love War,,"Robert Downey Jr., Chris Hemsworth",Spain,"June 03, 2018",2015,R,90 min,Comedy,A thrilling adventure filled with suspense.
+s1191,Movie,Secrets War,James Cameron,"Deepika Padukone, Tom Hanks, Shah Rukh Khan",,"April 06, 2014",2013,R,89 min,Documentary,A gripping story of ambition and betrayal.
+s1192,TV Show,Rise Code,Sanjay Leela Bhansali,"Leonardo DiCaprio, Tom Hanks",France,"December 19, 2011",1997,TV-MA,5 Seasons,"Sci-Fi, Crime",A mysterious plot that keeps you guessing.
+s1193,TV Show,Dream Game,Martin Scorsese,"Scarlett Johansson, Chris Hemsworth, Leonardo DiCaprio",Italy,"January 17, 2012",2003,TV-14,10 Seasons,Thriller,A mysterious plot that keeps you guessing.
+s1194,Movie,Dream Legacy,Greta Gerwig,"Tom Hanks, Emma Stone, Leonardo DiCaprio, Alia Bhatt",Japan,"December 04, 2011",2008,G,180 min,"Crime, Action",A deep dive into human relationships.
+s1195,TV Show,Secrets Mystery,Christopher Nolan,"Ranveer Singh, Scarlett Johansson, Shah Rukh Khan, Alia Bhatt",United Kingdom,"October 09, 2011",2001,PG-13,1 Season,"Comedy, Horror",An emotional journey of love and sacrifice.
+s1196,Movie,Rise Legacy,Rajkumar Hirani,,Japan,"May 07, 2023",2005,PG,128 min,Crime,A powerful tale of survival and courage.
+s1197,TV Show,Secrets Love,Sanjay Leela Bhansali,"Shah Rukh Khan, Ranveer Singh",Turkey,"July 10, 2012",2012,R,5 Seasons,"Sci-Fi, Crime",A gripping story of ambition and betrayal.
+s1198,Movie,Secrets Love,Greta Gerwig,,Germany,"March 06, 2016",2002,,130 min,"Documentary, Drama",A thrilling adventure filled with suspense.
+s1199,TV Show,Rise Code,Rajkumar Hirani,"Scarlett Johansson, Deepika Padukone",Italy,"December 22, 2016",2005,R,10 Seasons,"Comedy, Action, Sci-Fi",An emotional journey of love and sacrifice.
+s1200,TV Show,Night Game,Christopher Nolan,"Shah Rukh Khan, Deepika Padukone",Spain,"November 12, 2020",1999,PG,10 Seasons,Thriller,An emotional journey of love and sacrifice.
+s1201,Movie,Dark Shadow,Martin Scorsese,"Robert Downey Jr., Chris Hemsworth, Alia Bhatt",India,"April 18, 2011",1995,R,146 min,"Thriller, Sci-Fi",A powerful tale of survival and courage.
+s1202,TV Show,Love Code,Rajkumar Hirani,"Leonardo DiCaprio, Scarlett Johansson, Tom Hanks",Australia,"September 21, 2017",2002,TV-14,7 Seasons,"Drama, Crime, Sci-Fi",An emotional journey of love and sacrifice.
+s1203,Movie,Night Shadow,Sanjay Leela Bhansali,"Deepika Padukone, Alia Bhatt, Emma Stone",Italy,"June 26, 2023",2003,TV-14,156 min,"Crime, Horror, Comedy",A gripping story of ambition and betrayal.
+s1204,TV Show,Dream Power,Zoya Akhtar,"Shah Rukh Khan, Robert Downey Jr., Deepika Padukone",Turkey,"August 05, 2022",2003,G,5 Seasons,Thriller,A powerful tale of survival and courage.
+s1205,Movie,Night Code,Sanjay Leela Bhansali,"Scarlett Johansson, Leonardo DiCaprio, Chris Hemsworth",France,"April 11, 2011",2008,G,74 min,"Crime, Action, Documentary",A mysterious plot that keeps you guessing.
+s1206,Movie,Dream Night,Martin Scorsese,"Emma Stone, Scarlett Johansson",Italy,"December 28, 2021",1999,G,173 min,"Thriller, Documentary, Comedy",An emotional journey of love and sacrifice.
+s1207,TV Show,War Code,Martin Scorsese,"Deepika Padukone, Chris Hemsworth, Shah Rukh Khan, Tom Hanks",Australia,"January 04, 2015",2013,PG,2 Seasons,"Action, Adventure",A gripping story of ambition and betrayal.
+s1208,TV Show,Rise Secrets,,"Tom Hanks, Robert Downey Jr.",South Korea,"November 19, 2021",2009,G,3 Seasons,Sci-Fi,A thrilling adventure filled with suspense.
+s1209,Movie,Dream Shadow,,"Ranveer Singh, Scarlett Johansson",Mexico,"January 11, 2017",1997,R,151 min,"Horror, Crime",A deep dive into human relationships.
+s1210,TV Show,Shadow Game,Martin Scorsese,"Emma Stone, Tom Hanks, Leonardo DiCaprio",Australia,"February 08, 2010",2002,TV-14,5 Seasons,Comedy,A deep dive into human relationships.
+s1211,TV Show,Empire Code,,"Emma Stone, Ranveer Singh, Robert Downey Jr.",Australia,"September 30, 2013",1999,R,6 Seasons,Thriller,A deep dive into human relationships.
+s1212,Movie,Dark War,Quentin Tarantino,"Emma Stone, Scarlett Johansson, Shah Rukh Khan, Ranveer Singh",Mexico,"February 15, 2015",1996,G,102 min,"Crime, Drama, Adventure",A mysterious plot that keeps you guessing.
+s1213,Movie,Code Shadow,,"Alia Bhatt, Shah Rukh Khan, Deepika Padukone",United Kingdom,"August 29, 2024",2001,G,71 min,"Horror, Comedy",A mysterious plot that keeps you guessing.
+s1214,TV Show,Power War,Rajkumar Hirani,"Shah Rukh Khan, Deepika Padukone, Ranveer Singh, Alia Bhatt",Canada,"December 20, 2023",2014,TV-14,9 Seasons,Documentary,A mysterious plot that keeps you guessing.
+s1215,TV Show,Love Shadow,Quentin Tarantino,"Robert Downey Jr., Tom Hanks, Leonardo DiCaprio",,"August 16, 2016",1997,PG,8 Seasons,Comedy,A powerful tale of survival and courage.
+s1216,Movie,Mystery Rise,Anurag Kashyap,"Deepika Padukone, Chris Hemsworth, Leonardo DiCaprio",United Kingdom,"April 09, 2012",1996,TV-14,172 min,"Documentary, Horror, Comedy",A gripping story of ambition and betrayal.
+s1217,Movie,Code Love,Steven Spielberg,"Ranveer Singh, Deepika Padukone, Shah Rukh Khan",Germany,"March 21, 2010",2000,R,128 min,"Horror, Sci-Fi",A deep dive into human relationships.
+s1218,Movie,Love War,Steven Spielberg,"Chris Hemsworth, Ranveer Singh, Scarlett Johansson, Deepika Padukone",Germany,"July 15, 2012",1995,G,86 min,"Sci-Fi, Comedy",A deep dive into human relationships.
+s1219,TV Show,Empire Rise,Christopher Nolan,"Emma Stone, Tom Hanks, Robert Downey Jr., Deepika Padukone",Brazil,"January 12, 2011",1998,G,4 Seasons,"Documentary, Horror",An emotional journey of love and sacrifice.
+s1220,Movie,Dream Mystery,Anurag Kashyap,"Shah Rukh Khan, Chris Hemsworth",Germany,"April 06, 2010",2003,PG-13,140 min,"Horror, Crime, Action",A gripping story of ambition and betrayal.
+s1221,TV Show,Night Power,Anurag Kashyap,"Chris Hemsworth, Leonardo DiCaprio",Spain,"December 18, 2019",1996,TV-MA,2 Seasons,"Crime, Romance, Action",A mysterious plot that keeps you guessing.
+s1222,TV Show,Legacy Code,,"Robert Downey Jr., Emma Stone, Chris Hemsworth",Germany,"August 24, 2017",2017,TV-MA,4 Seasons,Documentary,A thrilling adventure filled with suspense.
+s1223,TV Show,Game Legacy,Christopher Nolan,"Scarlett Johansson, Alia Bhatt, Shah Rukh Khan",Canada,"April 14, 2022",2001,R,4 Seasons,"Action, Documentary",A gripping story of ambition and betrayal.
+s1224,TV Show,Mystery Dream,Sanjay Leela Bhansali,"Chris Hemsworth, Emma Stone, Scarlett Johansson",United States,"January 16, 2011",2011,PG,7 Seasons,"Sci-Fi, Adventure, Thriller",A mysterious plot that keeps you guessing.
+s1225,Movie,Empire Secrets,Sanjay Leela Bhansali,"Alia Bhatt, Ranveer Singh, Tom Hanks, Scarlett Johansson",Germany,"November 17, 2012",2004,PG-13,87 min,"Crime, Adventure",A thrilling adventure filled with suspense.
+s1226,TV Show,Dream Dark,Sanjay Leela Bhansali,"Robert Downey Jr., Scarlett Johansson, Emma Stone, Deepika Padukone",Australia,"June 01, 2022",2005,TV-14,9 Seasons,"Crime, Horror",A mysterious plot that keeps you guessing.
+s1227,TV Show,Night Shadow,Christopher Nolan,"Leonardo DiCaprio, Tom Hanks",Mexico,"June 23, 2019",2000,G,5 Seasons,Drama,A mysterious plot that keeps you guessing.
+s1228,TV Show,Night Game,,"Ranveer Singh, Emma Stone",Brazil,"July 30, 2014",2012,PG,5 Seasons,"Drama, Horror, Adventure",A deep dive into human relationships.
+s1229,TV Show,Shadow Shadow,Quentin Tarantino,"Tom Hanks, Robert Downey Jr., Ranveer Singh",Canada,"May 21, 2022",2004,G,2 Seasons,Thriller,A mysterious plot that keeps you guessing.
+s1230,Movie,Shadow Secrets,Zoya Akhtar,"Deepika Padukone, Leonardo DiCaprio, Robert Downey Jr., Tom Hanks",United Kingdom,"June 18, 2018",1996,TV-14,146 min,Crime,A mysterious plot that keeps you guessing.
+s1231,TV Show,Night Power,Rajkumar Hirani,"Emma Stone, Tom Hanks, Scarlett Johansson",Mexico,"January 01, 2021",2011,PG,9 Seasons,"Comedy, Documentary",An emotional journey of love and sacrifice.
+s1232,Movie,Legacy Legacy,Quentin Tarantino,"Emma Stone, Chris Hemsworth, Leonardo DiCaprio, Ranveer Singh",Italy,"November 17, 2024",2002,PG,149 min,Drama,A mysterious plot that keeps you guessing.
+s1233,TV Show,Mystery Night,Greta Gerwig,"Deepika Padukone, Leonardo DiCaprio, Robert Downey Jr., Ranveer Singh",Italy,"July 22, 2018",2010,,4 Seasons,"Adventure, Comedy",A gripping story of ambition and betrayal.
+s1234,Movie,Game Shadow,Quentin Tarantino,"Alia Bhatt, Shah Rukh Khan",Turkey,"January 25, 2022",2017,G,169 min,"Comedy, Thriller",A gripping story of ambition and betrayal.
+s1235,TV Show,Shadow Empire,,"Emma Stone, Shah Rukh Khan, Tom Hanks",Spain,"June 10, 2017",2007,R,7 Seasons,"Drama, Horror",A mysterious plot that keeps you guessing.
+s1236,Movie,Shadow Dream,Rajkumar Hirani,"Leonardo DiCaprio, Shah Rukh Khan, Robert Downey Jr., Deepika Padukone",Mexico,"December 30, 2021",2016,TV-MA,106 min,"Horror, Crime",A mysterious plot that keeps you guessing.
+s1237,Movie,Love Game,Greta Gerwig,"Deepika Padukone, Scarlett Johansson, Ranveer Singh, Robert Downey Jr.",Mexico,"August 18, 2020",2018,TV-MA,140 min,"Thriller, Comedy, Drama",A gripping story of ambition and betrayal.
+s1238,TV Show,Game Empire,Martin Scorsese,"Emma Stone, Scarlett Johansson, Ranveer Singh, Shah Rukh Khan",Turkey,"January 18, 2022",2003,PG-13,10 Seasons,Adventure,A deep dive into human relationships.
+s1239,Movie,Dream Empire,Quentin Tarantino,"Robert Downey Jr., Ranveer Singh, Scarlett Johansson",Canada,"July 09, 2016",1998,TV-MA,94 min,"Sci-Fi, Crime",A thrilling adventure filled with suspense.
+s1240,TV Show,Love Power,Martin Scorsese,"Leonardo DiCaprio, Robert Downey Jr.",Canada,"February 07, 2023",2017,R,5 Seasons,"Thriller, Documentary",A deep dive into human relationships.
+s1241,TV Show,Legacy Night,James Cameron,"Ranveer Singh, Shah Rukh Khan, Deepika Padukone, Alia Bhatt",Indonesia,"December 28, 2019",2012,G,2 Seasons,"Comedy, Drama, Adventure",A powerful tale of survival and courage.
+s1242,TV Show,Dark Mystery,,"Chris Hemsworth, Scarlett Johansson, Robert Downey Jr., Tom Hanks",Mexico,"March 27, 2023",2013,TV-14,3 Seasons,"Adventure, Crime",A gripping story of ambition and betrayal.
+s1243,TV Show,Game Shadow,Sanjay Leela Bhansali,"Scarlett Johansson, Chris Hemsworth, Ranveer Singh, Shah Rukh Khan",South Korea,"February 28, 2018",2016,PG-13,8 Seasons,"Drama, Action",A deep dive into human relationships.
+s1244,Movie,Rise Legacy,Quentin Tarantino,"Alia Bhatt, Chris Hemsworth, Emma Stone",United States,"May 30, 2011",2005,PG,151 min,"Romance, Adventure",A powerful tale of survival and courage.
+s1245,Movie,Dream Secrets,Rajkumar Hirani,"Tom Hanks, Emma Stone, Alia Bhatt",Turkey,"June 13, 2018",2006,R,147 min,Adventure,An emotional journey of love and sacrifice.
+s1246,TV Show,Dark Empire,Zoya Akhtar,"Scarlett Johansson, Robert Downey Jr.",Turkey,"September 18, 2013",1998,R,6 Seasons,"Comedy, Sci-Fi, Adventure",A deep dive into human relationships.
+s1247,Movie,Love Dream,Christopher Nolan,"Ranveer Singh, Scarlett Johansson",Japan,"April 02, 2023",1996,PG-13,77 min,Romance,An emotional journey of love and sacrifice.
+s1248,TV Show,Power Dream,,"Deepika Padukone, Shah Rukh Khan, Tom Hanks, Chris Hemsworth",Italy,"June 11, 2023",2022,PG-13,7 Seasons,"Thriller, Crime, Romance",An emotional journey of love and sacrifice.
+s1249,TV Show,Power Power,,"Shah Rukh Khan, Leonardo DiCaprio",Turkey,"March 03, 2020",2011,PG-13,10 Seasons,Thriller,A deep dive into human relationships.
+s1250,Movie,Game Night,Anurag Kashyap,"Emma Stone, Leonardo DiCaprio, Alia Bhatt, Deepika Padukone",Turkey,"December 02, 2021",1996,R,99 min,"Horror, Documentary",A powerful tale of survival and courage.
+s1251,Movie,Love Rise,Quentin Tarantino,"Deepika Padukone, Emma Stone",Canada,"July 18, 2019",1995,TV-MA,143 min,"Comedy, Adventure, Drama",A deep dive into human relationships.
+s1252,Movie,Secrets Legacy,Greta Gerwig,"Deepika Padukone, Emma Stone, Alia Bhatt",South Korea,"January 31, 2017",2003,R,166 min,Horror,A powerful tale of survival and courage.
+s1253,TV Show,Legacy Game,Zoya Akhtar,"Robert Downey Jr., Alia Bhatt, Scarlett Johansson, Emma Stone",India,"January 04, 2014",2002,G,3 Seasons,Action,A powerful tale of survival and courage.
+s1254,TV Show,Night Game,Christopher Nolan,"Leonardo DiCaprio, Shah Rukh Khan, Scarlett Johansson, Tom Hanks",Spain,"August 04, 2017",1997,PG-13,6 Seasons,Crime,A gripping story of ambition and betrayal.
+s1255,TV Show,Power Dream,Sanjay Leela Bhansali,,United Kingdom,"December 27, 2018",2015,TV-MA,4 Seasons,"Adventure, Romance, Action",A gripping story of ambition and betrayal.
+s1256,Movie,Love Dream,,"Scarlett Johansson, Shah Rukh Khan",Mexico,"October 19, 2023",2007,R,121 min,"Action, Adventure, Drama",A mysterious plot that keeps you guessing.
+s1257,Movie,Game Rise,James Cameron,"Robert Downey Jr., Deepika Padukone, Tom Hanks",Canada,"January 09, 2012",2009,PG,70 min,"Thriller, Horror",A powerful tale of survival and courage.
+s1258,Movie,Empire Game,Rajkumar Hirani,"Emma Stone, Deepika Padukone, Chris Hemsworth",South Korea,"July 13, 2022",2010,TV-14,169 min,"Sci-Fi, Drama",A deep dive into human relationships.
+s1259,Movie,Empire Secrets,Quentin Tarantino,"Robert Downey Jr., Alia Bhatt",Japan,"October 14, 2015",2012,,176 min,"Action, Romance",A gripping story of ambition and betrayal.
+s1260,TV Show,Empire Game,Anurag Kashyap,"Ranveer Singh, Deepika Padukone",Brazil,"September 02, 2017",2016,PG-13,8 Seasons,"Action, Crime, Adventure",A thrilling adventure filled with suspense.
+s1261,Movie,Dark Code,Sanjay Leela Bhansali,"Shah Rukh Khan, Ranveer Singh",Australia,"February 21, 2015",2010,PG,75 min,"Documentary, Crime",A deep dive into human relationships.
+s1262,TV Show,Love Night,Zoya Akhtar,"Scarlett Johansson, Leonardo DiCaprio, Alia Bhatt, Tom Hanks",United States,"January 03, 2021",2011,G,3 Seasons,"Comedy, Adventure",A deep dive into human relationships.
+s1263,TV Show,Shadow Dream,Sanjay Leela Bhansali,"Ranveer Singh, Deepika Padukone, Scarlett Johansson",Canada,"March 10, 2010",2003,PG,6 Seasons,"Thriller, Sci-Fi",A deep dive into human relationships.
+s1264,Movie,War Night,Greta Gerwig,"Ranveer Singh, Scarlett Johansson",Australia,"May 27, 2019",2002,G,104 min,Adventure,A deep dive into human relationships.
+s1265,TV Show,Love Night,Steven Spielberg,"Scarlett Johansson, Alia Bhatt",Indonesia,"May 26, 2014",2011,TV-14,8 Seasons,"Romance, Adventure",A powerful tale of survival and courage.
+s1266,Movie,Empire War,Quentin Tarantino,"Shah Rukh Khan, Chris Hemsworth, Robert Downey Jr.",Germany,"December 08, 2018",2012,TV-14,114 min,Horror,A gripping story of ambition and betrayal.
+s1267,TV Show,Dark Power,James Cameron,"Robert Downey Jr., Ranveer Singh, Chris Hemsworth",Italy,"August 01, 2023",2023,PG,5 Seasons,"Thriller, Crime",A mysterious plot that keeps you guessing.
+s1268,TV Show,Dream Power,Rajkumar Hirani,,Germany,"June 18, 2019",2005,G,5 Seasons,"Horror, Romance, Sci-Fi",A thrilling adventure filled with suspense.
+s1269,TV Show,Love Love,Steven Spielberg,"Deepika Padukone, Shah Rukh Khan, Tom Hanks, Emma Stone",India,"April 15, 2019",1997,R,9 Seasons,Drama,A deep dive into human relationships.
+s1270,Movie,Rise Power,Greta Gerwig,"Deepika Padukone, Chris Hemsworth",United Kingdom,"May 01, 2012",2011,TV-MA,74 min,"Documentary, Crime, Sci-Fi",A deep dive into human relationships.
+s1271,TV Show,Journey Love,James Cameron,"Chris Hemsworth, Alia Bhatt, Deepika Padukone, Scarlett Johansson",Canada,"April 21, 2022",2020,TV-14,6 Seasons,"Romance, Thriller",A thrilling adventure filled with suspense.
+s1272,Movie,Game Code,Steven Spielberg,"Emma Stone, Leonardo DiCaprio, Chris Hemsworth",Italy,"January 01, 2010",2004,,125 min,"Crime, Action",A gripping story of ambition and betrayal.
+s1273,TV Show,Secrets Mystery,Greta Gerwig,"Alia Bhatt, Ranveer Singh, Tom Hanks, Scarlett Johansson",Australia,"March 25, 2014",2002,PG,5 Seasons,"Adventure, Romance",A deep dive into human relationships.
+s1274,Movie,Love Love,Anurag Kashyap,"Ranveer Singh, Chris Hemsworth, Tom Hanks",United Kingdom,"July 15, 2011",1996,TV-MA,93 min,Romance,A thrilling adventure filled with suspense.
+s1275,Movie,War Shadow,Steven Spielberg,,Spain,"November 01, 2019",2004,R,117 min,"Drama, Documentary",A gripping story of ambition and betrayal.
+s1276,Movie,Rise Night,James Cameron,"Deepika Padukone, Alia Bhatt",India,"April 05, 2011",2002,R,101 min,"Drama, Action, Sci-Fi",A mysterious plot that keeps you guessing.
+s1277,Movie,Dream Dark,Zoya Akhtar,"Leonardo DiCaprio, Emma Stone",France,"September 09, 2021",2010,PG-13,116 min,Action,A gripping story of ambition and betrayal.
+s1278,Movie,Secrets Legacy,,"Shah Rukh Khan, Alia Bhatt, Tom Hanks, Leonardo DiCaprio",South Korea,"March 12, 2024",2020,G,146 min,Documentary,A gripping story of ambition and betrayal.
+s1279,Movie,Journey Empire,Martin Scorsese,"Leonardo DiCaprio, Ranveer Singh, Robert Downey Jr., Chris Hemsworth",Japan,"July 15, 2013",1998,PG-13,110 min,"Documentary, Sci-Fi, Action",A gripping story of ambition and betrayal.
+s1280,TV Show,War Love,Christopher Nolan,"Emma Stone, Deepika Padukone, Chris Hemsworth",United Kingdom,"January 13, 2018",2012,G,8 Seasons,"Crime, Adventure",An emotional journey of love and sacrifice.
+s1281,Movie,Love Journey,Zoya Akhtar,"Leonardo DiCaprio, Emma Stone, Alia Bhatt",Indonesia,"November 30, 2021",1995,TV-14,169 min,"Action, Documentary, Comedy",A mysterious plot that keeps you guessing.
+s1282,TV Show,Game Dream,James Cameron,"Robert Downey Jr., Alia Bhatt, Ranveer Singh",Japan,"April 05, 2014",1997,,3 Seasons,Drama,An emotional journey of love and sacrifice.
+s1283,Movie,Dark Empire,,"Chris Hemsworth, Emma Stone, Deepika Padukone",,"November 20, 2020",2002,TV-MA,71 min,Sci-Fi,A gripping story of ambition and betrayal.
+s1284,TV Show,Shadow Legacy,Greta Gerwig,"Leonardo DiCaprio, Deepika Padukone, Ranveer Singh, Robert Downey Jr.",France,"May 01, 2024",1997,PG,2 Seasons,Action,A powerful tale of survival and courage.
+s1285,TV Show,Dark Game,Sanjay Leela Bhansali,"Emma Stone, Ranveer Singh",India,"April 02, 2014",2013,R,7 Seasons,Thriller,An emotional journey of love and sacrifice.
+s1286,TV Show,Legacy Dream,Sanjay Leela Bhansali,"Robert Downey Jr., Emma Stone, Ranveer Singh",Spain,"April 27, 2021",2019,G,6 Seasons,"Action, Adventure, Crime",A deep dive into human relationships.
+s1287,TV Show,Journey Journey,Christopher Nolan,"Ranveer Singh, Leonardo DiCaprio, Scarlett Johansson",France,"January 28, 2018",1995,PG-13,4 Seasons,"Drama, Romance",A powerful tale of survival and courage.
+s1288,Movie,Shadow Journey,Steven Spielberg,"Tom Hanks, Ranveer Singh, Deepika Padukone, Alia Bhatt",South Korea,"February 12, 2012",2007,PG-13,163 min,Documentary,A deep dive into human relationships.
+s1289,Movie,Code Mystery,Sanjay Leela Bhansali,"Ranveer Singh, Deepika Padukone",,"December 13, 2020",2020,TV-MA,169 min,Documentary,A thrilling adventure filled with suspense.
+s1290,TV Show,Mystery Code,Quentin Tarantino,"Leonardo DiCaprio, Alia Bhatt, Ranveer Singh, Scarlett Johansson",Germany,"May 06, 2019",2012,TV-14,9 Seasons,"Action, Thriller, Drama",A mysterious plot that keeps you guessing.
+s1291,TV Show,Night Power,Rajkumar Hirani,"Alia Bhatt, Scarlett Johansson, Emma Stone",Italy,"December 30, 2019",2013,PG,7 Seasons,"Comedy, Horror",A powerful tale of survival and courage.
+s1292,TV Show,Night Love,Quentin Tarantino,"Ranveer Singh, Tom Hanks, Emma Stone, Shah Rukh Khan",Mexico,"December 04, 2012",2008,PG,2 Seasons,Horror,A deep dive into human relationships.
+s1293,TV Show,Dark Legacy,Christopher Nolan,"Robert Downey Jr., Chris Hemsworth",Italy,"October 24, 2017",1996,PG-13,4 Seasons,"Documentary, Thriller, Comedy",A gripping story of ambition and betrayal.
+s1294,Movie,Power Mystery,Zoya Akhtar,,India,"June 15, 2015",2004,TV-MA,112 min,Adventure,An emotional journey of love and sacrifice.
+s1295,Movie,Game Night,Anurag Kashyap,"Leonardo DiCaprio, Alia Bhatt",Australia,"April 04, 2022",2011,,91 min,Romance,An emotional journey of love and sacrifice.
+s1296,TV Show,Journey Dream,Rajkumar Hirani,"Robert Downey Jr., Shah Rukh Khan, Leonardo DiCaprio",Indonesia,"March 11, 2011",2007,R,9 Seasons,"Comedy, Documentary, Sci-Fi",A powerful tale of survival and courage.
+s1297,Movie,Dark Game,James Cameron,"Leonardo DiCaprio, Tom Hanks",France,"March 08, 2014",2005,G,90 min,Documentary,A mysterious plot that keeps you guessing.
+s1298,TV Show,Dream Rise,James Cameron,"Deepika Padukone, Alia Bhatt",Turkey,"December 21, 2017",1995,TV-14,4 Seasons,Documentary,A deep dive into human relationships.
+s1299,Movie,War Secrets,Sanjay Leela Bhansali,"Tom Hanks, Alia Bhatt, Ranveer Singh, Deepika Padukone",France,"December 21, 2011",2005,PG-13,96 min,"Thriller, Adventure, Action",An emotional journey of love and sacrifice.
+s1300,TV Show,Mystery Love,Steven Spielberg,"Scarlett Johansson, Robert Downey Jr., Shah Rukh Khan, Deepika Padukone",Brazil,"October 01, 2021",1998,PG-13,1 Season,"Horror, Crime",A thrilling adventure filled with suspense.
+s1301,TV Show,Mystery War,Quentin Tarantino,"Leonardo DiCaprio, Deepika Padukone",South Korea,"April 14, 2024",2002,PG-13,1 Season,"Comedy, Sci-Fi",An emotional journey of love and sacrifice.
+s1302,TV Show,Legacy Love,Anurag Kashyap,"Tom Hanks, Ranveer Singh",,"July 27, 2024",2019,TV-14,7 Seasons,Action,An emotional journey of love and sacrifice.
+s1303,Movie,Mystery Journey,Anurag Kashyap,"Tom Hanks, Alia Bhatt, Emma Stone",South Korea,"December 21, 2013",2007,R,148 min,"Crime, Adventure, Drama",A powerful tale of survival and courage.
+s1304,Movie,Journey Code,Quentin Tarantino,"Leonardo DiCaprio, Emma Stone, Alia Bhatt",Australia,"February 17, 2020",1996,R,120 min,"Romance, Sci-Fi",An emotional journey of love and sacrifice.
+s1305,TV Show,Power Mystery,,"Chris Hemsworth, Ranveer Singh",Japan,"August 08, 2016",1998,PG,9 Seasons,Horror,A deep dive into human relationships.
+s1306,TV Show,Shadow Love,Quentin Tarantino,"Deepika Padukone, Robert Downey Jr.",Indonesia,"February 11, 2020",2017,G,2 Seasons,Comedy,A mysterious plot that keeps you guessing.
+s1307,TV Show,Legacy Empire,Greta Gerwig,"Ranveer Singh, Scarlett Johansson, Alia Bhatt, Deepika Padukone",Mexico,"March 22, 2024",2000,PG,3 Seasons,Thriller,An emotional journey of love and sacrifice.
+s1308,Movie,Rise Rise,Anurag Kashyap,"Shah Rukh Khan, Scarlett Johansson",United States,"May 31, 2019",2014,TV-MA,128 min,"Sci-Fi, Adventure",A gripping story of ambition and betrayal.
+s1309,TV Show,Dark Power,Anurag Kashyap,"Ranveer Singh, Leonardo DiCaprio",Japan,"May 03, 2015",2003,PG,4 Seasons,Thriller,An emotional journey of love and sacrifice.
+s1310,Movie,Legacy Shadow,Christopher Nolan,"Deepika Padukone, Robert Downey Jr., Shah Rukh Khan, Leonardo DiCaprio",United Kingdom,"August 26, 2024",2000,PG,154 min,"Crime, Adventure, Thriller",A deep dive into human relationships.
+s1311,TV Show,Empire Night,Martin Scorsese,"Alia Bhatt, Emma Stone",Italy,"October 21, 2010",1999,TV-14,6 Seasons,"Horror, Adventure, Action",A mysterious plot that keeps you guessing.
+s1312,Movie,Shadow Empire,James Cameron,"Ranveer Singh, Deepika Padukone, Alia Bhatt",Germany,"September 23, 2023",2003,PG,115 min,Crime,A powerful tale of survival and courage.
+s1313,TV Show,War Dream,Steven Spielberg,"Deepika Padukone, Tom Hanks",,"August 28, 2021",1995,TV-MA,4 Seasons,"Horror, Crime, Drama",A thrilling adventure filled with suspense.
+s1314,TV Show,Night Dream,Quentin Tarantino,"Shah Rukh Khan, Deepika Padukone, Emma Stone",Germany,"July 27, 2022",2019,,6 Seasons,"Horror, Drama",An emotional journey of love and sacrifice.
+s1315,Movie,Code Legacy,Anurag Kashyap,"Scarlett Johansson, Chris Hemsworth",Italy,"May 31, 2017",2012,R,170 min,"Drama, Adventure",A thrilling adventure filled with suspense.
+s1316,TV Show,Game Shadow,Martin Scorsese,"Shah Rukh Khan, Scarlett Johansson, Deepika Padukone",Germany,"June 15, 2022",2007,PG-13,10 Seasons,"Horror, Thriller, Comedy",A thrilling adventure filled with suspense.
+s1317,TV Show,Rise Secrets,,"Chris Hemsworth, Deepika Padukone, Tom Hanks",United Kingdom,"September 17, 2010",1998,TV-MA,4 Seasons,Sci-Fi,A powerful tale of survival and courage.
+s1318,Movie,Mystery Game,Martin Scorsese,"Emma Stone, Deepika Padukone, Robert Downey Jr., Shah Rukh Khan",India,"October 28, 2020",2011,PG-13,96 min,"Drama, Sci-Fi, Horror",A mysterious plot that keeps you guessing.
+s1319,Movie,Rise Mystery,,"Robert Downey Jr., Chris Hemsworth",India,"February 03, 2010",2004,,167 min,"Action, Documentary",An emotional journey of love and sacrifice.
+s1320,Movie,Rise Game,Anurag Kashyap,"Scarlett Johansson, Ranveer Singh, Deepika Padukone",South Korea,"June 05, 2016",2012,PG-13,139 min,"Adventure, Documentary",A thrilling adventure filled with suspense.
+s1321,Movie,Power Dark,Zoya Akhtar,"Emma Stone, Chris Hemsworth, Leonardo DiCaprio",Italy,"May 09, 2016",2016,R,76 min,Horror,A deep dive into human relationships.
+s1322,Movie,Mystery Power,Anurag Kashyap,"Robert Downey Jr., Tom Hanks, Shah Rukh Khan",Mexico,"May 16, 2023",2019,PG-13,81 min,"Sci-Fi, Comedy, Crime",A thrilling adventure filled with suspense.
+s1323,TV Show,Dark Dark,Sanjay Leela Bhansali,"Alia Bhatt, Scarlett Johansson, Robert Downey Jr.",Indonesia,"July 21, 2020",2005,TV-MA,2 Seasons,"Comedy, Documentary",A deep dive into human relationships.
+s1324,TV Show,Rise Night,Sanjay Leela Bhansali,"Alia Bhatt, Shah Rukh Khan",Australia,"October 31, 2013",1997,PG,8 Seasons,"Crime, Horror",An emotional journey of love and sacrifice.
+s1325,Movie,Love Journey,Martin Scorsese,"Ranveer Singh, Alia Bhatt, Emma Stone, Deepika Padukone",Japan,"April 16, 2022",2017,G,155 min,Crime,A deep dive into human relationships.
+s1326,Movie,Power Journey,Rajkumar Hirani,"Deepika Padukone, Alia Bhatt",India,"April 14, 2023",2016,R,111 min,"Drama, Comedy",An emotional journey of love and sacrifice.
+s1327,Movie,Mystery Night,Christopher Nolan,"Scarlett Johansson, Chris Hemsworth, Deepika Padukone, Tom Hanks",Italy,"January 10, 2023",2001,TV-14,108 min,"Romance, Horror, Documentary",A gripping story of ambition and betrayal.
+s1328,Movie,Game Secrets,Zoya Akhtar,,United States,"September 19, 2023",1995,TV-14,84 min,"Drama, Action",A deep dive into human relationships.
+s1329,TV Show,Legacy War,Greta Gerwig,"Scarlett Johansson, Chris Hemsworth",Japan,"January 09, 2024",2007,TV-14,7 Seasons,Romance,A mysterious plot that keeps you guessing.
+s1330,Movie,Shadow Empire,Steven Spielberg,"Alia Bhatt, Scarlett Johansson, Shah Rukh Khan",Mexico,"January 05, 2013",2008,G,147 min,"Crime, Thriller",A deep dive into human relationships.
+s1331,TV Show,Code Journey,Quentin Tarantino,"Leonardo DiCaprio, Chris Hemsworth, Tom Hanks, Robert Downey Jr.",Spain,"May 20, 2022",2012,TV-MA,1 Season,"Sci-Fi, Documentary, Comedy",A powerful tale of survival and courage.
+s1332,TV Show,Love War,Zoya Akhtar,"Emma Stone, Shah Rukh Khan",Australia,"October 18, 2011",1997,PG,10 Seasons,"Crime, Drama",A thrilling adventure filled with suspense.
+s1333,Movie,Journey Game,Sanjay Leela Bhansali,"Robert Downey Jr., Deepika Padukone, Emma Stone",Brazil,"July 07, 2020",2014,G,170 min,"Romance, Drama, Sci-Fi",A powerful tale of survival and courage.
+s1334,Movie,Shadow Dream,Sanjay Leela Bhansali,,United Kingdom,"November 06, 2022",2011,TV-14,102 min,Crime,A thrilling adventure filled with suspense.
+s1335,TV Show,Shadow War,Steven Spielberg,"Scarlett Johansson, Chris Hemsworth, Robert Downey Jr., Alia Bhatt",Mexico,"October 06, 2015",2002,PG,1 Season,"Comedy, Thriller",A powerful tale of survival and courage.
+s1336,Movie,Night Secrets,Quentin Tarantino,"Scarlett Johansson, Tom Hanks, Robert Downey Jr., Leonardo DiCaprio",Mexico,"February 14, 2021",2021,PG-13,129 min,"Sci-Fi, Romance",A deep dive into human relationships.
+s1337,Movie,Dream War,Zoya Akhtar,"Leonardo DiCaprio, Deepika Padukone, Chris Hemsworth",Germany,"July 09, 2018",2011,TV-MA,82 min,"Documentary, Horror, Romance",A thrilling adventure filled with suspense.
+s1338,TV Show,Night Empire,Sanjay Leela Bhansali,"Tom Hanks, Ranveer Singh, Robert Downey Jr., Chris Hemsworth",United Kingdom,"December 28, 2015",2005,G,1 Season,Drama,A deep dive into human relationships.
+s1339,Movie,Empire Dream,Quentin Tarantino,"Tom Hanks, Leonardo DiCaprio, Emma Stone",United States,"October 12, 2021",2014,PG-13,146 min,"Comedy, Crime, Adventure",A powerful tale of survival and courage.
+s1340,Movie,Dream Night,Sanjay Leela Bhansali,"Shah Rukh Khan, Scarlett Johansson",Italy,"June 07, 2018",2016,G,128 min,"Horror, Documentary",A thrilling adventure filled with suspense.
+s1341,Movie,Rise Night,,"Deepika Padukone, Ranveer Singh",India,"August 30, 2011",2010,PG-13,148 min,"Thriller, Sci-Fi",A gripping story of ambition and betrayal.
+s1342,Movie,Night Secrets,Rajkumar Hirani,"Deepika Padukone, Shah Rukh Khan, Leonardo DiCaprio, Chris Hemsworth",Brazil,"February 15, 2022",2003,TV-MA,133 min,Drama,A gripping story of ambition and betrayal.
+s1343,TV Show,Love War,Greta Gerwig,"Chris Hemsworth, Ranveer Singh, Alia Bhatt, Tom Hanks",Mexico,"December 23, 2015",1997,TV-MA,7 Seasons,"Sci-Fi, Comedy, Documentary",A thrilling adventure filled with suspense.
+s1344,TV Show,Shadow Dream,Rajkumar Hirani,"Shah Rukh Khan, Chris Hemsworth, Deepika Padukone",United Kingdom,"December 26, 2018",2012,,7 Seasons,"Action, Romance, Horror",A gripping story of ambition and betrayal.
+s1345,TV Show,Empire Mystery,Quentin Tarantino,"Leonardo DiCaprio, Tom Hanks",India,"November 29, 2020",2020,TV-14,8 Seasons,"Sci-Fi, Drama, Adventure",A thrilling adventure filled with suspense.
+s1346,Movie,Night War,,"Emma Stone, Chris Hemsworth, Scarlett Johansson, Robert Downey Jr.",Indonesia,"July 29, 2017",1997,,88 min,"Drama, Sci-Fi",A powerful tale of survival and courage.
+s1347,Movie,War Dream,Steven Spielberg,"Shah Rukh Khan, Chris Hemsworth, Scarlett Johansson",India,"June 12, 2015",1998,PG,172 min,"Action, Comedy, Crime",A deep dive into human relationships.
+s1348,TV Show,Legacy Empire,Sanjay Leela Bhansali,"Tom Hanks, Leonardo DiCaprio, Scarlett Johansson",India,"January 07, 2019",2003,R,3 Seasons,"Documentary, Adventure, Thriller",A deep dive into human relationships.
+s1349,Movie,Shadow Love,,"Alia Bhatt, Scarlett Johansson, Leonardo DiCaprio, Tom Hanks",United States,"January 20, 2023",2000,G,153 min,"Romance, Horror, Sci-Fi",A mysterious plot that keeps you guessing.
+s1350,Movie,Love Dream,Anurag Kashyap,"Ranveer Singh, Leonardo DiCaprio",Brazil,"August 16, 2014",2010,TV-MA,150 min,"Documentary, Horror",A gripping story of ambition and betrayal.
+s1351,Movie,Empire Game,Sanjay Leela Bhansali,"Emma Stone, Tom Hanks, Chris Hemsworth, Alia Bhatt",Canada,"April 22, 2014",2003,TV-MA,171 min,Sci-Fi,A deep dive into human relationships.
+s1352,Movie,Dream Mystery,,"Tom Hanks, Alia Bhatt, Deepika Padukone",Mexico,"August 01, 2013",2009,,164 min,Adventure,An emotional journey of love and sacrifice.
+s1353,Movie,Journey Game,Quentin Tarantino,"Ranveer Singh, Robert Downey Jr., Alia Bhatt, Shah Rukh Khan",Indonesia,"August 27, 2010",2005,TV-MA,111 min,Comedy,An emotional journey of love and sacrifice.
+s1354,TV Show,Secrets Mystery,Anurag Kashyap,"Alia Bhatt, Scarlett Johansson",South Korea,"June 27, 2014",2009,TV-14,3 Seasons,"Action, Documentary",A thrilling adventure filled with suspense.
+s1355,Movie,Love Shadow,Christopher Nolan,"Chris Hemsworth, Ranveer Singh",Mexico,"July 14, 2017",2005,TV-14,147 min,Crime,An emotional journey of love and sacrifice.
+s1356,Movie,Secrets Code,Quentin Tarantino,"Deepika Padukone, Leonardo DiCaprio, Alia Bhatt",Canada,"December 10, 2011",2002,PG,98 min,"Thriller, Drama, Horror",A gripping story of ambition and betrayal.
+s1357,Movie,War Night,Greta Gerwig,"Shah Rukh Khan, Chris Hemsworth, Emma Stone",Japan,"July 22, 2020",2019,,163 min,"Action, Thriller",A thrilling adventure filled with suspense.
+s1358,TV Show,Dream Empire,,"Chris Hemsworth, Leonardo DiCaprio",Italy,"May 13, 2015",1999,R,3 Seasons,"Sci-Fi, Drama",A mysterious plot that keeps you guessing.
+s1359,Movie,Mystery War,Christopher Nolan,"Ranveer Singh, Emma Stone, Tom Hanks",India,"August 19, 2018",2014,G,77 min,"Documentary, Drama, Comedy",A deep dive into human relationships.
+s1360,TV Show,Power Shadow,Steven Spielberg,"Shah Rukh Khan, Emma Stone, Tom Hanks, Ranveer Singh",Canada,"June 09, 2020",2012,R,10 Seasons,"Action, Crime, Documentary",A thrilling adventure filled with suspense.
+s1361,TV Show,Dream Secrets,Rajkumar Hirani,"Chris Hemsworth, Emma Stone, Shah Rukh Khan",Japan,"April 18, 2021",2016,TV-14,8 Seasons,"Documentary, Comedy, Action",A deep dive into human relationships.
+s1362,Movie,Secrets Mystery,Rajkumar Hirani,"Shah Rukh Khan, Scarlett Johansson, Chris Hemsworth",Canada,"October 19, 2011",2011,TV-MA,107 min,"Adventure, Thriller",A deep dive into human relationships.
+s1363,TV Show,Journey War,Zoya Akhtar,"Tom Hanks, Emma Stone",Spain,"June 04, 2019",2013,G,6 Seasons,"Crime, Adventure",A powerful tale of survival and courage.
+s1364,TV Show,Rise Power,Zoya Akhtar,"Tom Hanks, Chris Hemsworth, Robert Downey Jr.",Mexico,"April 09, 2020",1996,TV-14,8 Seasons,Crime,An emotional journey of love and sacrifice.
+s1365,TV Show,Love Code,Steven Spielberg,"Leonardo DiCaprio, Robert Downey Jr.",Italy,"February 02, 2014",2003,PG-13,9 Seasons,"Drama, Documentary, Adventure",An emotional journey of love and sacrifice.
+s1366,TV Show,Game Love,Rajkumar Hirani,"Chris Hemsworth, Scarlett Johansson, Ranveer Singh",United Kingdom,"January 22, 2020",1995,PG,9 Seasons,"Romance, Sci-Fi",A thrilling adventure filled with suspense.
+s1367,Movie,War Mystery,Martin Scorsese,"Chris Hemsworth, Leonardo DiCaprio, Scarlett Johansson, Robert Downey Jr.",France,"September 05, 2022",1995,PG-13,127 min,"Comedy, Documentary",A gripping story of ambition and betrayal.
+s1368,Movie,Game Dark,Zoya Akhtar,"Emma Stone, Chris Hemsworth",India,"February 01, 2023",2011,R,110 min,"Crime, Adventure, Drama",A mysterious plot that keeps you guessing.
+s1369,TV Show,Love War,Martin Scorsese,"Deepika Padukone, Robert Downey Jr.",Italy,"December 01, 2018",2012,G,8 Seasons,"Horror, Sci-Fi, Romance",An emotional journey of love and sacrifice.
+s1370,TV Show,Love Code,Rajkumar Hirani,"Chris Hemsworth, Emma Stone, Robert Downey Jr.",South Korea,"April 17, 2019",2019,TV-MA,7 Seasons,"Romance, Horror, Thriller",A powerful tale of survival and courage.
+s1371,TV Show,Night Mystery,Steven Spielberg,"Emma Stone, Chris Hemsworth, Leonardo DiCaprio",France,"September 27, 2022",2021,R,9 Seasons,"Sci-Fi, Action, Drama",A gripping story of ambition and betrayal.
+s1372,Movie,Rise Dream,Anurag Kashyap,"Deepika Padukone, Alia Bhatt, Scarlett Johansson, Tom Hanks",Australia,"November 22, 2015",2002,,167 min,"Sci-Fi, Comedy",A powerful tale of survival and courage.
+s1373,TV Show,Journey Power,Zoya Akhtar,"Shah Rukh Khan, Robert Downey Jr., Leonardo DiCaprio",United Kingdom,"January 13, 2023",2013,TV-14,8 Seasons,"Thriller, Documentary, Crime",A gripping story of ambition and betrayal.
+s1374,TV Show,Secrets Dream,Martin Scorsese,,Australia,"February 06, 2018",1997,G,3 Seasons,Crime,An emotional journey of love and sacrifice.
+s1375,TV Show,Code Code,Zoya Akhtar,"Robert Downey Jr., Shah Rukh Khan, Ranveer Singh, Alia Bhatt",United Kingdom,"February 03, 2017",2011,R,7 Seasons,"Thriller, Comedy",An emotional journey of love and sacrifice.
+s1376,Movie,Dark Code,James Cameron,"Emma Stone, Ranveer Singh, Shah Rukh Khan, Tom Hanks",India,"April 16, 2021",1998,TV-MA,131 min,"Romance, Documentary",An emotional journey of love and sacrifice.
+s1377,TV Show,Game Night,Steven Spielberg,"Shah Rukh Khan, Tom Hanks",Brazil,"May 28, 2023",1999,TV-14,3 Seasons,Thriller,A gripping story of ambition and betrayal.
+s1378,TV Show,Empire Shadow,Greta Gerwig,,Mexico,"July 04, 2012",2011,R,2 Seasons,"Drama, Comedy",A thrilling adventure filled with suspense.
+s1379,Movie,Night Empire,Quentin Tarantino,"Scarlett Johansson, Robert Downey Jr.",,"March 01, 2012",1999,TV-14,144 min,"Documentary, Thriller",A powerful tale of survival and courage.
+s1380,Movie,Power Empire,,"Emma Stone, Tom Hanks",France,"April 29, 2021",2000,PG,70 min,"Comedy, Action, Sci-Fi",A thrilling adventure filled with suspense.
+s1381,Movie,Dream Empire,Martin Scorsese,"Tom Hanks, Emma Stone, Ranveer Singh",Mexico,"November 11, 2019",2005,TV-MA,136 min,Sci-Fi,A thrilling adventure filled with suspense.
+s1382,TV Show,War Shadow,,"Deepika Padukone, Chris Hemsworth, Ranveer Singh",Turkey,"July 01, 2022",2009,R,5 Seasons,"Action, Comedy",A deep dive into human relationships.
+s1383,TV Show,Shadow Dream,Rajkumar Hirani,"Shah Rukh Khan, Ranveer Singh, Scarlett Johansson, Tom Hanks",South Korea,"January 08, 2014",1998,PG-13,2 Seasons,"Action, Documentary",An emotional journey of love and sacrifice.
+s1384,TV Show,Dark Code,Anurag Kashyap,"Ranveer Singh, Deepika Padukone, Alia Bhatt, Scarlett Johansson",South Korea,"October 02, 2012",2007,PG,5 Seasons,Sci-Fi,A gripping story of ambition and betrayal.
+s1385,Movie,Journey Journey,Steven Spielberg,,Turkey,"August 16, 2015",1997,TV-MA,92 min,"Crime, Documentary",An emotional journey of love and sacrifice.
+s1386,TV Show,Power Empire,James Cameron,"Tom Hanks, Deepika Padukone, Chris Hemsworth",France,"December 14, 2023",2012,PG,9 Seasons,Drama,A deep dive into human relationships.
+s1387,Movie,Journey Legacy,Anurag Kashyap,"Scarlett Johansson, Emma Stone",Mexico,"August 09, 2018",2004,PG-13,132 min,"Thriller, Romance",A mysterious plot that keeps you guessing.
+s1388,TV Show,Night Empire,Anurag Kashyap,"Emma Stone, Chris Hemsworth, Ranveer Singh, Deepika Padukone",Japan,"December 07, 2020",1996,R,10 Seasons,"Crime, Documentary",A thrilling adventure filled with suspense.
+s1389,TV Show,Shadow Power,,"Ranveer Singh, Leonardo DiCaprio, Robert Downey Jr.",Spain,"May 19, 2011",2006,R,6 Seasons,Action,An emotional journey of love and sacrifice.
+s1390,Movie,Rise Power,,"Shah Rukh Khan, Robert Downey Jr., Scarlett Johansson",,"July 15, 2024",2005,,154 min,"Crime, Adventure",A deep dive into human relationships.
+s1391,TV Show,War Journey,Martin Scorsese,"Robert Downey Jr., Shah Rukh Khan, Chris Hemsworth",Australia,"June 17, 2010",2001,PG,6 Seasons,Crime,A thrilling adventure filled with suspense.
+s1392,TV Show,Dark Journey,Rajkumar Hirani,"Tom Hanks, Deepika Padukone, Emma Stone, Leonardo DiCaprio",South Korea,"October 12, 2019",2007,PG,2 Seasons,"Crime, Comedy, Documentary",A thrilling adventure filled with suspense.
+s1393,Movie,Night Game,Quentin Tarantino,"Deepika Padukone, Emma Stone",Spain,"September 15, 2022",2016,PG-13,123 min,"Romance, Adventure",A deep dive into human relationships.
+s1394,Movie,Dream War,Steven Spielberg,"Chris Hemsworth, Deepika Padukone",Japan,"June 02, 2010",2008,G,150 min,Adventure,An emotional journey of love and sacrifice.
+s1395,TV Show,Love Dark,Zoya Akhtar,"Robert Downey Jr., Shah Rukh Khan, Tom Hanks",France,"May 16, 2020",2004,TV-14,10 Seasons,Horror,An emotional journey of love and sacrifice.
+s1396,Movie,Dark Shadow,Zoya Akhtar,"Alia Bhatt, Ranveer Singh, Leonardo DiCaprio, Shah Rukh Khan",United Kingdom,"May 13, 2013",1995,TV-14,154 min,"Thriller, Drama, Sci-Fi",A gripping story of ambition and betrayal.
+s1397,Movie,Legacy Power,Rajkumar Hirani,"Robert Downey Jr., Shah Rukh Khan, Alia Bhatt",Brazil,"November 19, 2011",1999,PG,164 min,"Comedy, Adventure, Romance",A deep dive into human relationships.
+s1398,Movie,Power Empire,Martin Scorsese,"Alia Bhatt, Tom Hanks, Ranveer Singh, Shah Rukh Khan",United Kingdom,"May 05, 2015",2001,R,122 min,"Crime, Drama",A deep dive into human relationships.
+s1399,TV Show,Legacy Game,Quentin Tarantino,"Robert Downey Jr., Chris Hemsworth",Turkey,"July 14, 2012",2004,,10 Seasons,Drama,A mysterious plot that keeps you guessing.
+s1400,Movie,Game Secrets,Martin Scorsese,"Shah Rukh Khan, Emma Stone, Tom Hanks, Alia Bhatt",United States,"September 04, 2015",2007,TV-14,108 min,Action,A thrilling adventure filled with suspense.
+s1401,Movie,Mystery Journey,Greta Gerwig,"Shah Rukh Khan, Chris Hemsworth, Emma Stone",Indonesia,"August 05, 2013",2005,TV-MA,175 min,Romance,A powerful tale of survival and courage.
+s1402,Movie,Secrets Power,James Cameron,"Leonardo DiCaprio, Ranveer Singh, Scarlett Johansson",Mexico,"November 22, 2017",2015,R,95 min,"Romance, Documentary, Comedy",A gripping story of ambition and betrayal.
+s1403,Movie,Game War,Steven Spielberg,"Alia Bhatt, Robert Downey Jr., Chris Hemsworth, Tom Hanks",United Kingdom,"August 07, 2015",2003,PG,175 min,"Romance, Action",A gripping story of ambition and betrayal.
+s1404,TV Show,Love Secrets,Sanjay Leela Bhansali,"Emma Stone, Tom Hanks",Italy,"March 31, 2018",2001,PG-13,1 Season,"Crime, Horror",A powerful tale of survival and courage.
+s1405,TV Show,Empire Legacy,Sanjay Leela Bhansali,"Emma Stone, Alia Bhatt, Chris Hemsworth, Ranveer Singh",India,"May 07, 2013",2002,PG-13,5 Seasons,"Sci-Fi, Horror",An emotional journey of love and sacrifice.
+s1406,TV Show,Power Dark,Zoya Akhtar,"Alia Bhatt, Scarlett Johansson",United Kingdom,"August 20, 2014",1995,TV-14,4 Seasons,"Sci-Fi, Action, Documentary",A powerful tale of survival and courage.
+s1407,TV Show,Shadow Journey,Martin Scorsese,"Tom Hanks, Alia Bhatt, Emma Stone",France,"December 04, 2011",1997,TV-MA,1 Season,"Action, Sci-Fi",A thrilling adventure filled with suspense.
+s1408,Movie,Rise Game,Zoya Akhtar,"Robert Downey Jr., Scarlett Johansson, Leonardo DiCaprio, Deepika Padukone",United Kingdom,"February 13, 2010",2010,R,86 min,Documentary,A mysterious plot that keeps you guessing.
+s1409,TV Show,Rise Empire,Steven Spielberg,"Robert Downey Jr., Alia Bhatt, Deepika Padukone",France,"March 07, 2013",2003,R,3 Seasons,"Sci-Fi, Thriller",A powerful tale of survival and courage.
+s1410,TV Show,Dark Love,,"Deepika Padukone, Scarlett Johansson, Chris Hemsworth",Indonesia,"March 12, 2011",2010,,6 Seasons,"Adventure, Sci-Fi, Crime",A deep dive into human relationships.
+s1411,Movie,Empire Legacy,,"Scarlett Johansson, Emma Stone",South Korea,"April 27, 2013",2013,TV-MA,137 min,"Thriller, Horror, Comedy",An emotional journey of love and sacrifice.
+s1412,TV Show,Mystery Legacy,,"Shah Rukh Khan, Alia Bhatt, Robert Downey Jr., Deepika Padukone",India,"February 12, 2012",2005,TV-MA,8 Seasons,"Sci-Fi, Crime, Romance",A powerful tale of survival and courage.
+s1413,Movie,Shadow Dream,Anurag Kashyap,"Ranveer Singh, Scarlett Johansson, Tom Hanks, Alia Bhatt",,"May 22, 2017",2015,TV-MA,165 min,Adventure,A powerful tale of survival and courage.
+s1414,TV Show,Secrets Rise,Greta Gerwig,,United Kingdom,"January 29, 2012",2007,TV-14,3 Seasons,Romance,A deep dive into human relationships.
+s1415,TV Show,Mystery Dream,Martin Scorsese,"Emma Stone, Tom Hanks, Chris Hemsworth",Spain,"December 15, 2016",2010,PG,7 Seasons,Horror,A thrilling adventure filled with suspense.
+s1416,Movie,Dream Secrets,,"Tom Hanks, Scarlett Johansson, Chris Hemsworth",Australia,"September 27, 2019",2011,R,125 min,Sci-Fi,A thrilling adventure filled with suspense.
+s1417,Movie,Dream Mystery,Quentin Tarantino,"Ranveer Singh, Leonardo DiCaprio, Shah Rukh Khan",Japan,"November 12, 2012",1998,R,82 min,"Crime, Romance",A thrilling adventure filled with suspense.
+s1418,TV Show,Empire Night,Rajkumar Hirani,"Scarlett Johansson, Ranveer Singh, Alia Bhatt",,"February 18, 2023",2008,TV-14,6 Seasons,"Sci-Fi, Crime, Romance",A thrilling adventure filled with suspense.
+s1419,Movie,Love Empire,Sanjay Leela Bhansali,"Shah Rukh Khan, Alia Bhatt, Leonardo DiCaprio, Chris Hemsworth",United States,"September 26, 2014",2000,R,158 min,"Crime, Sci-Fi",A thrilling adventure filled with suspense.
+s1420,TV Show,Night Rise,,"Shah Rukh Khan, Leonardo DiCaprio",Canada,"November 10, 2018",1995,G,3 Seasons,"Action, Horror, Crime",A gripping story of ambition and betrayal.
+s1421,TV Show,Love Journey,Rajkumar Hirani,"Chris Hemsworth, Ranveer Singh",Turkey,"May 24, 2020",2009,PG-13,5 Seasons,"Horror, Drama, Documentary",A gripping story of ambition and betrayal.
+s1422,Movie,Code War,Greta Gerwig,"Ranveer Singh, Emma Stone, Deepika Padukone, Leonardo DiCaprio",Italy,"February 21, 2024",2011,PG,156 min,"Action, Drama",A powerful tale of survival and courage.
+s1423,Movie,Power Legacy,Zoya Akhtar,"Chris Hemsworth, Shah Rukh Khan, Ranveer Singh",Australia,"June 20, 2019",2006,R,72 min,Romance,A mysterious plot that keeps you guessing.
+s1424,Movie,Legacy Journey,Quentin Tarantino,"Robert Downey Jr., Chris Hemsworth, Scarlett Johansson, Emma Stone",Spain,"July 11, 2020",2008,G,153 min,"Documentary, Sci-Fi, Thriller",A powerful tale of survival and courage.
+s1425,Movie,War War,,"Tom Hanks, Scarlett Johansson",India,"May 02, 2016",2008,R,108 min,Action,A powerful tale of survival and courage.
+s1426,Movie,Legacy Mystery,Steven Spielberg,"Leonardo DiCaprio, Shah Rukh Khan, Robert Downey Jr., Tom Hanks",Canada,"May 29, 2010",1998,R,103 min,"Documentary, Drama",A powerful tale of survival and courage.
+s1427,TV Show,Code War,Sanjay Leela Bhansali,"Leonardo DiCaprio, Chris Hemsworth, Emma Stone, Alia Bhatt",India,"May 23, 2013",1998,TV-MA,9 Seasons,Thriller,A mysterious plot that keeps you guessing.
+s1428,Movie,Mystery Legacy,Zoya Akhtar,"Chris Hemsworth, Shah Rukh Khan, Scarlett Johansson, Robert Downey Jr.",Turkey,"August 10, 2014",1999,PG-13,126 min,"Drama, Action",A deep dive into human relationships.
+s1429,TV Show,Game Love,,"Robert Downey Jr., Tom Hanks, Scarlett Johansson",Japan,"June 07, 2016",2008,PG-13,7 Seasons,"Horror, Sci-Fi",A powerful tale of survival and courage.
+s1430,TV Show,Journey Love,James Cameron,"Robert Downey Jr., Ranveer Singh",Mexico,"September 01, 2010",2000,R,1 Season,"Thriller, Drama, Romance",A deep dive into human relationships.
+s1431,TV Show,Code Rise,Martin Scorsese,"Deepika Padukone, Emma Stone",United Kingdom,"June 02, 2022",2017,G,4 Seasons,"Crime, Sci-Fi, Documentary",A mysterious plot that keeps you guessing.
+s1432,TV Show,Mystery Rise,,"Scarlett Johansson, Emma Stone, Deepika Padukone",Japan,"June 05, 2014",2012,TV-14,3 Seasons,Drama,A powerful tale of survival and courage.
+s1433,TV Show,Code Night,Greta Gerwig,"Leonardo DiCaprio, Robert Downey Jr.",Japan,"June 01, 2015",2006,G,2 Seasons,"Romance, Drama",A deep dive into human relationships.
+s1434,TV Show,Night War,Sanjay Leela Bhansali,"Emma Stone, Tom Hanks, Robert Downey Jr., Scarlett Johansson",Mexico,"April 19, 2015",2013,G,7 Seasons,"Action, Comedy, Documentary",A powerful tale of survival and courage.
+s1435,Movie,Journey Empire,Greta Gerwig,"Shah Rukh Khan, Leonardo DiCaprio",United Kingdom,"February 07, 2018",2010,TV-MA,117 min,"Adventure, Horror, Crime",A thrilling adventure filled with suspense.
+s1436,TV Show,Secrets Journey,Anurag Kashyap,"Scarlett Johansson, Ranveer Singh, Emma Stone",Italy,"April 10, 2024",1999,PG,9 Seasons,Action,A deep dive into human relationships.
+s1437,TV Show,War Love,Martin Scorsese,"Ranveer Singh, Alia Bhatt",Germany,"September 25, 2010",2004,,3 Seasons,Documentary,A thrilling adventure filled with suspense.
+s1438,TV Show,Rise Journey,,"Alia Bhatt, Leonardo DiCaprio, Deepika Padukone, Scarlett Johansson",Turkey,"October 20, 2016",2010,,9 Seasons,"Comedy, Drama",A deep dive into human relationships.
+s1439,TV Show,Rise Power,Martin Scorsese,"Ranveer Singh, Scarlett Johansson, Emma Stone",Italy,"November 08, 2022",2019,R,3 Seasons,"Documentary, Comedy, Horror",A deep dive into human relationships.
+s1440,Movie,Legacy Game,,"Deepika Padukone, Shah Rukh Khan, Scarlett Johansson",South Korea,"November 14, 2018",2015,G,109 min,"Comedy, Adventure, Crime",An emotional journey of love and sacrifice.
+s1441,Movie,Game Dark,James Cameron,"Emma Stone, Scarlett Johansson",France,"October 16, 2022",2020,G,177 min,"Sci-Fi, Comedy, Documentary",A deep dive into human relationships.
+s1442,Movie,Code Mystery,,"Leonardo DiCaprio, Emma Stone, Robert Downey Jr.",India,"January 09, 2021",1998,PG,91 min,"Thriller, Crime",A thrilling adventure filled with suspense.
+s1443,Movie,Rise Secrets,Christopher Nolan,"Scarlett Johansson, Leonardo DiCaprio, Emma Stone",India,"June 17, 2013",2005,TV-14,103 min,"Comedy, Drama",An emotional journey of love and sacrifice.
+s1444,Movie,Power Dark,James Cameron,"Deepika Padukone, Leonardo DiCaprio",Japan,"May 23, 2023",2008,TV-MA,122 min,"Action, Drama, Romance",A powerful tale of survival and courage.
+s1445,Movie,Night Game,Steven Spielberg,"Chris Hemsworth, Shah Rukh Khan, Tom Hanks",United Kingdom,"July 11, 2015",2006,PG-13,170 min,Adventure,A deep dive into human relationships.
+s1446,TV Show,Shadow Code,Sanjay Leela Bhansali,"Leonardo DiCaprio, Ranveer Singh",Italy,"December 09, 2010",2003,G,7 Seasons,"Action, Adventure",A thrilling adventure filled with suspense.
+s1447,Movie,War Game,Zoya Akhtar,,Turkey,"August 15, 2013",1999,TV-14,125 min,Crime,A powerful tale of survival and courage.
+s1448,TV Show,Dream Rise,Anurag Kashyap,"Robert Downey Jr., Ranveer Singh, Tom Hanks, Chris Hemsworth",Germany,"September 07, 2017",1995,PG-13,1 Season,"Sci-Fi, Drama, Adventure",A mysterious plot that keeps you guessing.
+s1449,Movie,Game Mystery,Anurag Kashyap,"Shah Rukh Khan, Ranveer Singh, Leonardo DiCaprio, Alia Bhatt",Italy,"April 08, 2019",2016,R,175 min,"Documentary, Horror, Thriller",A mysterious plot that keeps you guessing.
+s1450,Movie,Journey Legacy,Anurag Kashyap,,Mexico,"October 19, 2012",2003,G,115 min,Comedy,A powerful tale of survival and courage.
+s1451,TV Show,Dark Journey,Christopher Nolan,"Ranveer Singh, Tom Hanks, Leonardo DiCaprio, Shah Rukh Khan",Australia,"December 17, 2014",2007,TV-14,10 Seasons,"Sci-Fi, Thriller, Action",A mysterious plot that keeps you guessing.
+s1452,Movie,Power Love,Steven Spielberg,"Tom Hanks, Emma Stone, Deepika Padukone, Shah Rukh Khan",United States,"June 20, 2011",2003,R,70 min,"Drama, Documentary",A deep dive into human relationships.
+s1453,TV Show,Empire Dream,Anurag Kashyap,"Tom Hanks, Leonardo DiCaprio",Spain,"February 23, 2016",2012,TV-MA,7 Seasons,Documentary,A gripping story of ambition and betrayal.
+s1454,Movie,War Secrets,Quentin Tarantino,"Deepika Padukone, Shah Rukh Khan, Emma Stone",,"January 23, 2015",2008,PG,172 min,"Documentary, Romance, Action",A gripping story of ambition and betrayal.
+s1455,TV Show,Legacy Code,,"Shah Rukh Khan, Chris Hemsworth",Australia,"May 07, 2015",2009,TV-MA,1 Season,Horror,A thrilling adventure filled with suspense.
+s1456,Movie,Shadow Mystery,Christopher Nolan,"Alia Bhatt, Shah Rukh Khan, Emma Stone, Robert Downey Jr.",United States,"November 10, 2012",2004,R,82 min,"Horror, Action, Drama",A deep dive into human relationships.
+s1457,TV Show,Night Secrets,Sanjay Leela Bhansali,"Leonardo DiCaprio, Chris Hemsworth, Robert Downey Jr., Deepika Padukone",India,"May 30, 2020",1995,TV-MA,10 Seasons,Crime,An emotional journey of love and sacrifice.
+s1458,TV Show,Secrets Journey,Anurag Kashyap,"Leonardo DiCaprio, Ranveer Singh",South Korea,"December 21, 2017",2008,G,6 Seasons,"Crime, Adventure",An emotional journey of love and sacrifice.
+s1459,Movie,Rise Power,Martin Scorsese,"Ranveer Singh, Scarlett Johansson, Leonardo DiCaprio, Shah Rukh Khan",Turkey,"July 13, 2020",2012,R,114 min,Action,A mysterious plot that keeps you guessing.
+s1460,Movie,Legacy Dark,Anurag Kashyap,"Ranveer Singh, Robert Downey Jr., Deepika Padukone",United Kingdom,"July 15, 2011",1998,TV-MA,133 min,Drama,A mysterious plot that keeps you guessing.
+s1461,Movie,Journey Power,Anurag Kashyap,"Alia Bhatt, Tom Hanks, Ranveer Singh",United States,"March 02, 2015",2006,,115 min,Adventure,A gripping story of ambition and betrayal.
+s1462,Movie,Journey Dark,Martin Scorsese,,,"July 08, 2016",2001,PG-13,103 min,"Thriller, Documentary, Action",An emotional journey of love and sacrifice.
+s1463,Movie,Love Code,Rajkumar Hirani,,Spain,"June 26, 2010",1998,PG-13,109 min,"Action, Documentary",A thrilling adventure filled with suspense.
+s1464,Movie,Night Power,Rajkumar Hirani,"Tom Hanks, Ranveer Singh",Brazil,"October 26, 2021",2006,R,151 min,Drama,A powerful tale of survival and courage.
+s1465,Movie,Rise Night,Quentin Tarantino,,Turkey,"January 04, 2022",1999,PG,132 min,Comedy,A deep dive into human relationships.
+s1466,Movie,Game Secrets,James Cameron,"Chris Hemsworth, Scarlett Johansson, Robert Downey Jr., Ranveer Singh",Brazil,"October 03, 2013",2010,R,130 min,"Crime, Horror",A mysterious plot that keeps you guessing.
+s1467,Movie,Dark Mystery,Quentin Tarantino,"Alia Bhatt, Ranveer Singh, Scarlett Johansson",Germany,"August 25, 2014",2003,PG-13,166 min,Romance,A deep dive into human relationships.
+s1468,TV Show,Power Shadow,Sanjay Leela Bhansali,"Chris Hemsworth, Alia Bhatt, Emma Stone",Italy,"March 01, 2015",2005,TV-MA,3 Seasons,"Action, Romance",A mysterious plot that keeps you guessing.
+s1469,Movie,Mystery Empire,James Cameron,"Shah Rukh Khan, Deepika Padukone, Tom Hanks, Leonardo DiCaprio",Germany,"January 20, 2018",1996,TV-14,95 min,"Documentary, Romance, Adventure",A mysterious plot that keeps you guessing.
+s1470,TV Show,War Power,James Cameron,"Deepika Padukone, Ranveer Singh",Mexico,"April 11, 2014",2007,PG,1 Season,"Adventure, Thriller",A deep dive into human relationships.
+s1471,Movie,War War,Quentin Tarantino,"Chris Hemsworth, Ranveer Singh, Robert Downey Jr., Alia Bhatt",Turkey,"February 02, 2015",2001,G,123 min,Sci-Fi,A deep dive into human relationships.
+s1472,Movie,Love Power,Zoya Akhtar,"Chris Hemsworth, Robert Downey Jr.",Spain,"May 28, 2018",2008,R,167 min,"Adventure, Romance, Documentary",A powerful tale of survival and courage.
+s1473,Movie,Night Shadow,Steven Spielberg,"Ranveer Singh, Alia Bhatt, Emma Stone",Spain,"September 24, 2022",1997,PG-13,130 min,Documentary,A powerful tale of survival and courage.
+s1474,TV Show,Mystery Rise,,"Scarlett Johansson, Leonardo DiCaprio, Chris Hemsworth, Emma Stone",India,"May 01, 2024",2024,TV-14,4 Seasons,Romance,A mysterious plot that keeps you guessing.
+s1475,Movie,Shadow Legacy,Steven Spielberg,"Alia Bhatt, Scarlett Johansson, Shah Rukh Khan",Spain,"March 13, 2020",2010,R,180 min,Thriller,An emotional journey of love and sacrifice.
+s1476,TV Show,Code War,Steven Spielberg,"Ranveer Singh, Tom Hanks, Chris Hemsworth",United States,"September 11, 2019",1999,R,10 Seasons,Adventure,A thrilling adventure filled with suspense.
+s1477,TV Show,Journey Power,,,Indonesia,"April 27, 2020",2009,G,5 Seasons,"Crime, Thriller",A deep dive into human relationships.
+s1478,Movie,Mystery Power,Anurag Kashyap,"Scarlett Johansson, Shah Rukh Khan, Alia Bhatt, Robert Downey Jr.",Canada,"January 11, 2014",2000,G,138 min,"Comedy, Action",A deep dive into human relationships.
+s1479,TV Show,Empire Legacy,,"Alia Bhatt, Chris Hemsworth, Scarlett Johansson",Japan,"May 26, 2022",1996,TV-MA,8 Seasons,"Documentary, Horror",An emotional journey of love and sacrifice.
+s1480,TV Show,Shadow Rise,Steven Spielberg,"Chris Hemsworth, Ranveer Singh, Emma Stone, Leonardo DiCaprio",Australia,"November 06, 2010",2002,R,3 Seasons,"Romance, Thriller",An emotional journey of love and sacrifice.
+s1481,Movie,Empire Love,James Cameron,"Shah Rukh Khan, Leonardo DiCaprio",United Kingdom,"August 13, 2023",2009,PG-13,161 min,Adventure,An emotional journey of love and sacrifice.
+s1482,TV Show,Code Dream,Rajkumar Hirani,"Chris Hemsworth, Leonardo DiCaprio, Emma Stone",,"January 27, 2011",2007,PG-13,6 Seasons,Action,A gripping story of ambition and betrayal.
+s1483,Movie,Shadow Shadow,Quentin Tarantino,"Tom Hanks, Shah Rukh Khan",Turkey,"June 17, 2019",2016,PG-13,75 min,"Adventure, Comedy",A thrilling adventure filled with suspense.
+s1484,TV Show,Dream Dark,James Cameron,"Shah Rukh Khan, Tom Hanks, Emma Stone",Germany,"August 10, 2022",2000,,6 Seasons,Horror,An emotional journey of love and sacrifice.
+s1485,TV Show,Empire Dream,Sanjay Leela Bhansali,"Tom Hanks, Alia Bhatt",South Korea,"December 09, 2014",2010,TV-MA,9 Seasons,"Thriller, Romance, Comedy",A powerful tale of survival and courage.
+s1486,TV Show,War Secrets,Steven Spielberg,"Robert Downey Jr., Chris Hemsworth, Shah Rukh Khan, Scarlett Johansson",,"February 25, 2024",2024,R,9 Seasons,"Action, Adventure, Drama",An emotional journey of love and sacrifice.
+s1487,Movie,Night Mystery,Quentin Tarantino,"Ranveer Singh, Shah Rukh Khan",Germany,"October 29, 2023",2010,PG-13,118 min,Drama,An emotional journey of love and sacrifice.
+s1488,TV Show,Love Rise,Christopher Nolan,"Deepika Padukone, Leonardo DiCaprio, Tom Hanks",Germany,"May 16, 2017",2005,PG,1 Season,"Action, Crime, Horror",A powerful tale of survival and courage.
+s1489,TV Show,Journey Dream,,"Tom Hanks, Leonardo DiCaprio",United Kingdom,"February 12, 2014",2001,PG-13,10 Seasons,"Action, Crime, Comedy",A deep dive into human relationships.
+s1490,TV Show,Love War,Greta Gerwig,"Deepika Padukone, Ranveer Singh",Australia,"December 26, 2016",2001,R,2 Seasons,"Horror, Crime",An emotional journey of love and sacrifice.
+s1491,TV Show,Secrets Game,Greta Gerwig,"Leonardo DiCaprio, Alia Bhatt, Emma Stone",Mexico,"November 25, 2019",2004,PG-13,9 Seasons,"Thriller, Romance, Horror",A deep dive into human relationships.
+s1492,TV Show,Rise Secrets,Anurag Kashyap,,Italy,"March 04, 2020",2001,PG-13,1 Season,Adventure,A mysterious plot that keeps you guessing.
+s1493,TV Show,Secrets Mystery,Greta Gerwig,"Alia Bhatt, Chris Hemsworth, Deepika Padukone",South Korea,"January 08, 2021",1997,TV-MA,2 Seasons,"Crime, Thriller",An emotional journey of love and sacrifice.
+s1494,TV Show,Night Mystery,Martin Scorsese,"Robert Downey Jr., Leonardo DiCaprio, Alia Bhatt",Brazil,"September 23, 2015",2002,TV-MA,6 Seasons,"Drama, Thriller, Romance",A powerful tale of survival and courage.
+s1495,TV Show,Rise Dark,Steven Spielberg,,Australia,"April 22, 2013",2007,PG,2 Seasons,"Action, Horror, Thriller",A deep dive into human relationships.
+s1496,TV Show,Game Game,Greta Gerwig,"Alia Bhatt, Shah Rukh Khan, Emma Stone, Robert Downey Jr.",Mexico,"October 11, 2016",2006,TV-14,4 Seasons,"Horror, Romance, Drama",An emotional journey of love and sacrifice.
+s1497,TV Show,Empire Empire,Greta Gerwig,"Deepika Padukone, Alia Bhatt, Scarlett Johansson, Shah Rukh Khan",Brazil,"January 13, 2010",1999,PG-13,9 Seasons,Sci-Fi,A powerful tale of survival and courage.
+s1498,Movie,Dark Shadow,Quentin Tarantino,"Chris Hemsworth, Shah Rukh Khan, Scarlett Johansson",India,"March 01, 2014",2007,TV-MA,113 min,Crime,An emotional journey of love and sacrifice.
+s1499,TV Show,Dream Night,Christopher Nolan,"Ranveer Singh, Leonardo DiCaprio",Japan,"November 18, 2020",2020,,10 Seasons,"Romance, Sci-Fi, Adventure",A thrilling adventure filled with suspense.
+s1500,TV Show,Legacy Dream,Martin Scorsese,"Alia Bhatt, Ranveer Singh, Leonardo DiCaprio",Turkey,"July 20, 2017",2005,TV-MA,8 Seasons,"Horror, Thriller, Drama",A powerful tale of survival and courage.
+s1501,Movie,Rise War,Quentin Tarantino,"Chris Hemsworth, Emma Stone, Alia Bhatt, Robert Downey Jr.",Australia,"November 25, 2021",2021,G,116 min,Documentary,A mysterious plot that keeps you guessing.
+s1502,TV Show,Power Journey,Sanjay Leela Bhansali,"Alia Bhatt, Chris Hemsworth, Shah Rukh Khan",France,"March 29, 2015",2014,PG-13,9 Seasons,"Adventure, Drama, Thriller",A deep dive into human relationships.
+s1503,Movie,Code Dream,Anurag Kashyap,"Shah Rukh Khan, Chris Hemsworth, Tom Hanks",United Kingdom,"October 04, 2016",2016,TV-MA,125 min,"Drama, Thriller, Documentary",A deep dive into human relationships.
+s1504,TV Show,War Rise,Rajkumar Hirani,"Chris Hemsworth, Shah Rukh Khan, Robert Downey Jr., Alia Bhatt",South Korea,"December 11, 2014",2014,TV-14,7 Seasons,"Horror, Adventure, Crime",An emotional journey of love and sacrifice.
+s1505,Movie,Empire Rise,,,Indonesia,"October 24, 2015",2001,TV-MA,143 min,"Thriller, Documentary",A deep dive into human relationships.
+s1506,Movie,Shadow Power,Greta Gerwig,"Robert Downey Jr., Scarlett Johansson, Tom Hanks",United States,"December 21, 2016",2012,TV-14,88 min,"Action, Sci-Fi",A mysterious plot that keeps you guessing.
+s1507,TV Show,Power Rise,Christopher Nolan,"Emma Stone, Shah Rukh Khan, Deepika Padukone",Brazil,"April 22, 2013",2013,PG-13,8 Seasons,"Horror, Drama",A thrilling adventure filled with suspense.
+s1508,Movie,Code War,Quentin Tarantino,"Scarlett Johansson, Chris Hemsworth",France,"September 22, 2014",2000,PG,120 min,"Horror, Sci-Fi",A thrilling adventure filled with suspense.
+s1509,TV Show,Empire Game,Zoya Akhtar,"Emma Stone, Alia Bhatt",Germany,"October 09, 2018",2013,TV-MA,5 Seasons,"Thriller, Crime",A deep dive into human relationships.
+s1510,TV Show,Mystery Love,Quentin Tarantino,"Robert Downey Jr., Shah Rukh Khan",Turkey,"July 12, 2016",1999,R,3 Seasons,Comedy,A thrilling adventure filled with suspense.
+s1511,TV Show,Shadow Empire,Martin Scorsese,"Alia Bhatt, Tom Hanks",,"January 11, 2014",2002,TV-14,10 Seasons,Horror,A mysterious plot that keeps you guessing.
+s1512,Movie,Code Code,Zoya Akhtar,"Robert Downey Jr., Leonardo DiCaprio, Shah Rukh Khan",India,"May 26, 2020",2010,PG,98 min,Crime,A powerful tale of survival and courage.
+s1513,TV Show,War War,,"Chris Hemsworth, Alia Bhatt, Deepika Padukone",India,"February 21, 2016",2005,PG,3 Seasons,"Drama, Horror",A powerful tale of survival and courage.
+s1514,TV Show,Game Code,Rajkumar Hirani,"Shah Rukh Khan, Scarlett Johansson",Brazil,"June 08, 2011",2000,,8 Seasons,"Comedy, Drama",An emotional journey of love and sacrifice.
+s1515,Movie,Love Empire,Christopher Nolan,,France,"August 21, 2024",2006,PG-13,124 min,"Drama, Action, Romance",A gripping story of ambition and betrayal.
+s1516,TV Show,Game Journey,Anurag Kashyap,"Robert Downey Jr., Emma Stone, Tom Hanks, Ranveer Singh",Turkey,"October 13, 2024",1996,PG-13,3 Seasons,"Action, Thriller",A powerful tale of survival and courage.
+s1517,Movie,Legacy Rise,Sanjay Leela Bhansali,"Deepika Padukone, Ranveer Singh, Alia Bhatt, Robert Downey Jr.",Spain,"April 10, 2023",2009,TV-14,156 min,"Thriller, Adventure",An emotional journey of love and sacrifice.
+s1518,Movie,War Rise,Quentin Tarantino,"Emma Stone, Scarlett Johansson, Alia Bhatt, Chris Hemsworth",Mexico,"February 14, 2024",2008,PG,101 min,Romance,A gripping story of ambition and betrayal.
+s1519,Movie,Secrets Empire,Rajkumar Hirani,"Deepika Padukone, Scarlett Johansson, Tom Hanks",India,"April 20, 2022",2007,PG-13,118 min,Comedy,An emotional journey of love and sacrifice.
+s1520,TV Show,Code Night,James Cameron,"Deepika Padukone, Emma Stone, Ranveer Singh, Chris Hemsworth",United States,"March 17, 2023",2000,R,3 Seasons,"Adventure, Crime",A powerful tale of survival and courage.
+s1521,TV Show,Power Love,James Cameron,"Scarlett Johansson, Ranveer Singh, Alia Bhatt, Deepika Padukone",United States,"September 11, 2020",2018,TV-14,4 Seasons,"Crime, Horror, Sci-Fi",An emotional journey of love and sacrifice.
+s1522,TV Show,Night Journey,Zoya Akhtar,"Tom Hanks, Deepika Padukone, Shah Rukh Khan, Scarlett Johansson",Germany,"December 09, 2017",1997,TV-MA,4 Seasons,Thriller,A powerful tale of survival and courage.
+s1523,Movie,War Rise,Anurag Kashyap,"Alia Bhatt, Emma Stone",United Kingdom,"November 24, 2011",2010,G,156 min,"Comedy, Horror, Drama",A powerful tale of survival and courage.
+s1524,Movie,War Secrets,Martin Scorsese,"Emma Stone, Leonardo DiCaprio, Chris Hemsworth, Shah Rukh Khan",Indonesia,"March 01, 2010",2002,TV-14,177 min,Adventure,A thrilling adventure filled with suspense.
+s1525,Movie,Journey Secrets,Rajkumar Hirani,"Tom Hanks, Emma Stone, Shah Rukh Khan, Scarlett Johansson",France,"June 25, 2019",2003,G,150 min,"Horror, Action, Romance",A mysterious plot that keeps you guessing.
+s1526,Movie,Mystery Power,Christopher Nolan,"Chris Hemsworth, Robert Downey Jr., Deepika Padukone, Scarlett Johansson",Germany,"May 21, 2020",2018,TV-14,71 min,Horror,A deep dive into human relationships.
+s1527,Movie,Game Game,Greta Gerwig,"Leonardo DiCaprio, Scarlett Johansson, Deepika Padukone",Spain,"November 26, 2011",2006,R,93 min,"Romance, Comedy, Sci-Fi",A mysterious plot that keeps you guessing.
+s1528,TV Show,Love Legacy,Christopher Nolan,"Tom Hanks, Shah Rukh Khan, Ranveer Singh, Scarlett Johansson",,"August 18, 2013",2007,TV-14,1 Season,Action,A deep dive into human relationships.
+s1529,TV Show,Secrets Journey,Steven Spielberg,"Emma Stone, Alia Bhatt, Scarlett Johansson",India,"August 31, 2012",1995,TV-14,9 Seasons,Action,A gripping story of ambition and betrayal.
+s1530,TV Show,Power War,,"Chris Hemsworth, Shah Rukh Khan, Alia Bhatt",United Kingdom,"August 21, 2019",2018,PG-13,5 Seasons,Romance,A mysterious plot that keeps you guessing.
+s1531,Movie,Code Secrets,Rajkumar Hirani,"Ranveer Singh, Scarlett Johansson, Tom Hanks, Alia Bhatt",Australia,"December 11, 2024",1999,PG-13,121 min,Romance,An emotional journey of love and sacrifice.
+s1532,Movie,Shadow Power,Christopher Nolan,"Deepika Padukone, Tom Hanks, Emma Stone, Scarlett Johansson",United States,"July 25, 2019",2011,TV-MA,108 min,Romance,A thrilling adventure filled with suspense.
+s1533,TV Show,War Secrets,Christopher Nolan,"Leonardo DiCaprio, Robert Downey Jr.",Italy,"November 15, 2017",2003,TV-MA,7 Seasons,Romance,A deep dive into human relationships.
+s1534,TV Show,Rise Empire,,,Turkey,"July 01, 2017",1999,G,6 Seasons,"Crime, Adventure, Documentary",An emotional journey of love and sacrifice.
+s1535,TV Show,Power Secrets,,"Ranveer Singh, Shah Rukh Khan, Leonardo DiCaprio, Deepika Padukone",Indonesia,"September 17, 2014",2001,R,2 Seasons,Adventure,A powerful tale of survival and courage.
+s1536,TV Show,War Journey,Quentin Tarantino,"Leonardo DiCaprio, Scarlett Johansson",Japan,"October 05, 2016",2003,PG,6 Seasons,"Sci-Fi, Comedy",A deep dive into human relationships.
+s1537,Movie,Secrets Game,James Cameron,"Ranveer Singh, Deepika Padukone",United Kingdom,"October 30, 2020",2004,,142 min,Action,A mysterious plot that keeps you guessing.
+s1538,TV Show,Dream Game,Rajkumar Hirani,"Alia Bhatt, Emma Stone, Ranveer Singh, Tom Hanks",Canada,"February 07, 2021",2000,,10 Seasons,Crime,A mysterious plot that keeps you guessing.
+s1539,Movie,Journey Game,James Cameron,"Deepika Padukone, Ranveer Singh",United Kingdom,"July 02, 2021",2002,,100 min,"Drama, Thriller",A thrilling adventure filled with suspense.
+s1540,Movie,Code Night,,"Emma Stone, Shah Rukh Khan",,"January 25, 2016",2006,TV-14,111 min,Adventure,A thrilling adventure filled with suspense.
+s1541,Movie,Mystery Power,Christopher Nolan,"Robert Downey Jr., Tom Hanks",France,"February 28, 2019",2000,TV-MA,138 min,"Crime, Comedy, Horror",A mysterious plot that keeps you guessing.
+s1542,TV Show,Dream Power,Anurag Kashyap,"Tom Hanks, Alia Bhatt, Scarlett Johansson",Brazil,"January 18, 2024",2018,PG-13,8 Seasons,Sci-Fi,An emotional journey of love and sacrifice.
+s1543,TV Show,Code Code,Sanjay Leela Bhansali,"Scarlett Johansson, Deepika Padukone, Leonardo DiCaprio, Ranveer Singh",United Kingdom,"February 24, 2014",2007,PG-13,2 Seasons,Comedy,A deep dive into human relationships.
+s1544,Movie,Mystery Dream,Rajkumar Hirani,"Leonardo DiCaprio, Shah Rukh Khan",United States,"March 16, 2020",1998,G,75 min,Action,A gripping story of ambition and betrayal.
+s1545,TV Show,Dream Power,,"Emma Stone, Robert Downey Jr.",India,"March 14, 2013",2001,PG,8 Seasons,Romance,A thrilling adventure filled with suspense.
+s1546,TV Show,Dark Shadow,Zoya Akhtar,"Leonardo DiCaprio, Ranveer Singh",France,"June 19, 2013",1998,R,3 Seasons,Action,A gripping story of ambition and betrayal.
+s1547,Movie,Secrets Love,Zoya Akhtar,"Alia Bhatt, Shah Rukh Khan, Chris Hemsworth, Emma Stone",Canada,"August 01, 2019",1998,TV-14,115 min,Crime,A thrilling adventure filled with suspense.
+s1548,Movie,Mystery Mystery,Christopher Nolan,"Alia Bhatt, Emma Stone",United Kingdom,"February 01, 2018",2016,G,157 min,"Crime, Romance",A thrilling adventure filled with suspense.
+s1549,Movie,Mystery Journey,Zoya Akhtar,"Shah Rukh Khan, Leonardo DiCaprio, Scarlett Johansson, Alia Bhatt",Germany,"January 30, 2016",1999,G,171 min,"Comedy, Crime",A powerful tale of survival and courage.
